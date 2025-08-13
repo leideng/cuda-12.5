@@ -1,0 +1,2912 @@
+cuda-12.5/
+├── bin
+│   ├── bin2c
+│   ├── compute-sanitizer
+│   ├── crt
+│   │   ├── link.stub
+│   │   └── prelink.stub
+│   ├── cudafe++
+│   ├── cuda-gdb
+│   ├── cuda-gdb-minimal
+│   ├── cuda-gdb-python3.10-tui
+│   ├── cuda-gdb-python3.11-tui
+│   ├── cuda-gdb-python3.12-tui
+│   ├── cuda-gdb-python3.8-tui
+│   ├── cuda-gdb-python3.9-tui
+│   ├── cuda-gdbserver
+│   ├── cu++filt
+│   ├── cuobjdump
+│   ├── fatbinary
+│   ├── ncu
+│   ├── ncu-ui
+│   ├── nvcc
+│   ├── __nvcc_device_query
+│   ├── nvcc.profile
+│   ├── nvdisasm
+│   ├── nvlink
+│   ├── nvprof
+│   ├── nvprune
+│   └── ptxas
+├── compat
+│   ├── libcudadebugger.so.1 -> libcudadebugger.so.555.42.06
+│   ├── libcudadebugger.so.555.42.06
+│   ├── libcuda.so -> libcuda.so.1
+│   ├── libcuda.so.1 -> libcuda.so.555.42.06
+│   ├── libcuda.so.555.42.06
+│   ├── libnvidia-nvvm.so -> libnvidia-nvvm.so.4
+│   ├── libnvidia-nvvm.so.4 -> libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-pkcs11-openssl3.so.555.42.06
+│   ├── libnvidia-pkcs11.so.555.42.06
+│   ├── libnvidia-ptxjitcompiler.so.1 -> libnvidia-ptxjitcompiler.so.555.42.06
+│   └── libnvidia-ptxjitcompiler.so.555.42.06
+├── compute-sanitizer
+│   ├── compute-sanitizer
+│   ├── docs
+│   │   ├── common
+│   │   │   ├── formatting
+│   │   │   │   ├── bg-head.png
+│   │   │   │   ├── bg-horiz.png
+│   │   │   │   ├── bg-left.png
+│   │   │   │   ├── bg-right.png
+│   │   │   │   ├── bg-sidehead-glow.png
+│   │   │   │   ├── bg-sidehead.png
+│   │   │   │   ├── bg-vert.png
+│   │   │   │   ├── commonltr.css
+│   │   │   │   ├── common.min.js
+│   │   │   │   ├── cppapiref.css
+│   │   │   │   ├── cuda-toolkit-documentation.png
+│   │   │   │   ├── devtools-documentation.png
+│   │   │   │   ├── devzone.png
+│   │   │   │   ├── dita.style.css
+│   │   │   │   ├── html5shiv-printshiv.min.js
+│   │   │   │   ├── jquery.ba-hashchange.min.js
+│   │   │   │   ├── jquery.min.js
+│   │   │   │   ├── jquery.scrollintoview.min.js
+│   │   │   │   ├── magnify-dropdown.png
+│   │   │   │   ├── magnify.png
+│   │   │   │   ├── nvidia.png
+│   │   │   │   ├── prettify
+│   │   │   │   │   ├── lang-aea.js
+│   │   │   │   │   ├── lang-agc.js
+│   │   │   │   │   ├── lang-apollo.js
+│   │   │   │   │   ├── lang-basic.js
+│   │   │   │   │   ├── lang-cbm.js
+│   │   │   │   │   ├── lang-clj.js
+│   │   │   │   │   ├── lang-cl.js
+│   │   │   │   │   ├── lang-css.js
+│   │   │   │   │   ├── lang-dart.js
+│   │   │   │   │   ├── lang-el.js
+│   │   │   │   │   ├── lang-erlang.js
+│   │   │   │   │   ├── lang-erl.js
+│   │   │   │   │   ├── lang-fs.js
+│   │   │   │   │   ├── lang-go.js
+│   │   │   │   │   ├── lang-hs.js
+│   │   │   │   │   ├── lang-lasso.js
+│   │   │   │   │   ├── lang-lassoscript.js
+│   │   │   │   │   ├── lang-latex.js
+│   │   │   │   │   ├── lang-lgt.js
+│   │   │   │   │   ├── lang-lisp.js
+│   │   │   │   │   ├── lang-ll.js
+│   │   │   │   │   ├── lang-llvm.js
+│   │   │   │   │   ├── lang-logtalk.js
+│   │   │   │   │   ├── lang-ls.js
+│   │   │   │   │   ├── lang-lsp.js
+│   │   │   │   │   ├── lang-lua.js
+│   │   │   │   │   ├── lang-matlab.js
+│   │   │   │   │   ├── lang-ml.js
+│   │   │   │   │   ├── lang-mumps.js
+│   │   │   │   │   ├── lang-nemerle.js
+│   │   │   │   │   ├── lang-n.js
+│   │   │   │   │   ├── lang-pascal.js
+│   │   │   │   │   ├── lang-proto.js
+│   │   │   │   │   ├── lang-rd.js
+│   │   │   │   │   ├── lang-r.js
+│   │   │   │   │   ├── lang-rkt.js
+│   │   │   │   │   ├── lang-rust.js
+│   │   │   │   │   ├── lang-scala.js
+│   │   │   │   │   ├── lang-scm.js
+│   │   │   │   │   ├── lang-s.js
+│   │   │   │   │   ├── lang-Splus.js
+│   │   │   │   │   ├── lang-sql.js
+│   │   │   │   │   ├── lang-ss.js
+│   │   │   │   │   ├── lang-swift.js
+│   │   │   │   │   ├── lang-tcl.js
+│   │   │   │   │   ├── lang-tex.js
+│   │   │   │   │   ├── lang-vb.js
+│   │   │   │   │   ├── lang-vbs.js
+│   │   │   │   │   ├── lang-vhd.js
+│   │   │   │   │   ├── lang-vhdl.js
+│   │   │   │   │   ├── lang-wiki.js
+│   │   │   │   │   ├── lang-xq.js
+│   │   │   │   │   ├── lang-xquery.js
+│   │   │   │   │   ├── lang-yaml.js
+│   │   │   │   │   ├── lang-yml.js
+│   │   │   │   │   ├── onLoad.png
+│   │   │   │   │   ├── prettify.css
+│   │   │   │   │   ├── prettify.js
+│   │   │   │   │   └── run_prettify.js
+│   │   │   │   ├── qwcode.highlight.css
+│   │   │   │   ├── search-clear.png
+│   │   │   │   └── site.css
+│   │   │   └── scripts
+│   │   │       ├── google-analytics
+│   │   │       │   ├── google-analytics-tracker.js
+│   │   │       │   └── google-analytics-write.js
+│   │   │       └── tynt
+│   │   │           └── tynt.js
+│   │   ├── ComputeSanitizer
+│   │   │   ├── graphics
+│   │   │   │   ├── no-padding.png
+│   │   │   │   ├── padding.png
+│   │   │   │   ├── use-after-free.png
+│   │   │   │   └── use-before-alloc.png
+│   │   │   └── index.html
+│   │   ├── CopyrightAndLicenses
+│   │   │   └── index.html
+│   │   ├── index.html
+│   │   ├── pdf
+│   │   │   ├── ComputeSanitizer.pdf
+│   │   │   ├── CopyrightAndLicenses.pdf
+│   │   │   ├── ReleaseNotes.pdf
+│   │   │   ├── SanitizerApiGuide.pdf
+│   │   │   └── SanitizerNvtxGuide.pdf
+│   │   ├── ReleaseNotes
+│   │   │   └── index.html
+│   │   ├── SanitizerApi
+│   │   │   ├── annotated.html
+│   │   │   ├── classes.html
+│   │   │   ├── doxygen.css
+│   │   │   ├── doxygen.png
+│   │   │   ├── ftv2blank.png
+│   │   │   ├── ftv2doc.png
+│   │   │   ├── ftv2folderclosed.png
+│   │   │   ├── ftv2folderopen.png
+│   │   │   ├── ftv2lastnode.png
+│   │   │   ├── ftv2link.png
+│   │   │   ├── ftv2mlastnode.png
+│   │   │   ├── ftv2mnode.png
+│   │   │   ├── ftv2node.png
+│   │   │   ├── ftv2plastnode.png
+│   │   │   ├── ftv2pnode.png
+│   │   │   ├── ftv2vertline.png
+│   │   │   ├── functions.html
+│   │   │   ├── functions_vars.html
+│   │   │   ├── group__SANITIZER__BARRIER__API.html
+│   │   │   ├── group__SANITIZER__CALLBACK__API.html
+│   │   │   ├── group__SANITIZER__MEMORY__API.html
+│   │   │   ├── group__SANITIZER__PATCHING__API.html
+│   │   │   ├── group__SANITIZER__RESULT__API.html
+│   │   │   ├── group__SANITIZER__STREAM__API.html
+│   │   │   ├── index.html
+│   │   │   ├── modules.html
+│   │   │   ├── notices-header.html
+│   │   │   ├── structSanitizer__BatchMemopData.html
+│   │   │   ├── structSanitizer__CallbackData.html
+│   │   │   ├── structSanitizer__EventData.html
+│   │   │   ├── structSanitizer__ExternalMemoryData.html
+│   │   │   ├── structSanitizer__GraphExecData.html
+│   │   │   ├── structSanitizer__GraphLaunchData.html
+│   │   │   ├── structSanitizer__GraphNodeLaunchData.html
+│   │   │   ├── structSanitizer__LaunchData.html
+│   │   │   ├── structSanitizer__MemcpyData.html
+│   │   │   ├── structSanitizer__MemsetData.html
+│   │   │   ├── structSanitizer__ResourceArrayData.html
+│   │   │   ├── structSanitizer__ResourceContextData.html
+│   │   │   ├── structSanitizer__ResourceFunctionsLazyLoadedData.html
+│   │   │   ├── structSanitizer__ResourceMemoryData.html
+│   │   │   ├── structSanitizer__ResourceMempoolData.html
+│   │   │   ├── structSanitizer__ResourceModuleData.html
+│   │   │   ├── structSanitizer__ResourceStreamData.html
+│   │   │   ├── structSanitizer__ResourceVirtualRange.html
+│   │   │   ├── structSanitizer__SynchronizeData.html
+│   │   │   ├── structSanitizer__UvmData.html
+│   │   │   ├── tab_b.gif
+│   │   │   ├── tab_l.gif
+│   │   │   ├── tab_r.gif
+│   │   │   └── tabs.css
+│   │   ├── SanitizerApiGuide
+│   │   │   └── index.html
+│   │   ├── SanitizerNvtxGuide
+│   │   │   └── index.html
+│   │   └── search
+│   │       ├── check.html
+│   │       ├── files.js
+│   │       ├── htmlFileInfoList.js
+│   │       ├── htmlFileList.js
+│   │       ├── index-1.js
+│   │       ├── index-2.js
+│   │       ├── index-3.js
+│   │       ├── nwSearchFnt.min.js
+│   │       └── stemmers
+│   │           └── en_stemmer.min.js
+│   ├── include
+│   │   ├── generated_cuda_gl_interop_meta.h
+│   │   ├── generated_cudaGL_meta.h
+│   │   ├── generated_cuda_meta.h
+│   │   ├── generated_cuda_profiler_api_meta.h
+│   │   ├── generated_cuda_runtime_api_meta.h
+│   │   ├── generated_cuda_vdpau_interop_meta.h
+│   │   ├── generated_cudaVDPAU_meta.h
+│   │   ├── sanitizer_barrier.h
+│   │   ├── sanitizer_callbacks.h
+│   │   ├── sanitizer_driver_cbid.h
+│   │   ├── sanitizer.h
+│   │   ├── sanitizer_memory.h
+│   │   ├── sanitizer_patching.h
+│   │   ├── sanitizer_result.h
+│   │   ├── sanitizer_runtime_cbid.h
+│   │   └── sanitizer_stream.h
+│   ├── libInterceptorInjectionTarget.so
+│   ├── libsanitizer-collection.so
+│   ├── libsanitizer-public.so
+│   ├── libTreeLauncherPlaceholder.so
+│   ├── libTreeLauncherTargetInjection.so
+│   ├── libTreeLauncherTargetUpdatePreloadInjection.so
+│   ├── TreeLauncherSubreaper
+│   ├── TreeLauncherTargetLdPreloadHelper
+│   └── x86
+│       ├── libInterceptorInjectionTarget.so
+│       ├── libTreeLauncherPlaceholder.so
+│       ├── libTreeLauncherTargetInjection.so
+│       ├── libTreeLauncherTargetUpdatePreloadInjection.so
+│       ├── TreeLauncherSubreaper
+│       └── TreeLauncherTargetLdPreloadHelper
+├── doc
+│   └── man
+│       └── man3
+│           ├── CUfileDescr_t.3
+│           ├── CUfileDrvProps.3
+│           ├── CUfileError.3
+│           ├── CUfileFSOps.3
+│           ├── cufile.h.3
+│           ├── CUfileIOEvents.3
+│           ├── CUfileIOParams.3
+│           ├── CUfileOpError.h.3
+│           └── cufileRDMAInfo.3
+├── extras
+│   ├── CUPTI
+│   │   ├── doc
+│   │   │   └── html
+│   │   │       ├── api
+│   │   │       │   ├── data-structures.html
+│   │   │       │   ├── group__CUPTI__ACTIVITY__API.html
+│   │   │       │   ├── group__CUPTI__CALLBACK__API.html
+│   │   │       │   ├── group__CUPTI__CHECKPOINT__API.html
+│   │   │       │   ├── group__CUPTI__EVENT__API.html
+│   │   │       │   ├── group__CUPTI__METRIC__API.html
+│   │   │       │   ├── group__CUPTI__PCSAMPLING__API.html
+│   │   │       │   ├── group__CUPTI__PCSAMPLING__UTILITY.html
+│   │   │       │   ├── group__CUPTI__PROFILER__API.html
+│   │   │       │   ├── group__CUPTI__RESULT__API.html
+│   │   │       │   ├── group__CUPTI__SASS__METRICS__API.html
+│   │   │       │   ├── group__CUPTI__VERSION__API.html
+│   │   │       │   ├── modules.html
+│   │   │       │   ├── namespaceCUPTI_1_1PcSamplingUtil.html
+│   │   │       │   ├── namespaceCUPTI.html
+│   │   │       │   ├── namespaceNV_1_1Cupti_1_1Checkpoint.html
+│   │   │       │   ├── namespaceNV_1_1Cupti.html
+│   │   │       │   ├── namespaceNV.html
+│   │   │       │   ├── namespaces.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1BufferInfo.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1CUptiUtil__GetBufferInfoParams.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1CUptiUtil__GetHeaderDataParams.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1CUptiUtil__GetPcSampDataParams.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1CUptiUtil__MergePcSampDataParams.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1CUptiUtil__PutPcSampDataParams.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1Header.html
+│   │   │       │   ├── structCUPTI_1_1PcSamplingUtil_1_1PcSamplingStallReasons.html
+│   │   │       │   ├── structCUpti__ActivityAPI.html
+│   │   │       │   ├── structCUpti__ActivityAutoBoostState.html
+│   │   │       │   ├── structCUpti__ActivityBranch2.html
+│   │   │       │   ├── structCUpti__ActivityBranch.html
+│   │   │       │   ├── structCUpti__ActivityCdpKernel.html
+│   │   │       │   ├── structCUpti__ActivityContext2.html
+│   │   │       │   ├── structCUpti__ActivityContext3.html
+│   │   │       │   ├── structCUpti__ActivityContext.html
+│   │   │       │   ├── structCUpti__ActivityCudaEvent.html
+│   │   │       │   ├── structCUpti__ActivityDevice2.html
+│   │   │       │   ├── structCUpti__ActivityDevice3.html
+│   │   │       │   ├── structCUpti__ActivityDevice4.html
+│   │   │       │   ├── structCUpti__ActivityDevice5.html
+│   │   │       │   ├── structCUpti__ActivityDeviceAttribute.html
+│   │   │       │   ├── structCUpti__ActivityDevice.html
+│   │   │       │   ├── structCUpti__ActivityEnvironment.html
+│   │   │       │   ├── structCUpti__ActivityEvent.html
+│   │   │       │   ├── structCUpti__ActivityEventInstance.html
+│   │   │       │   ├── structCUpti__ActivityExternalCorrelation.html
+│   │   │       │   ├── structCUpti__ActivityFunction.html
+│   │   │       │   ├── structCUpti__ActivityGlobalAccess2.html
+│   │   │       │   ├── structCUpti__ActivityGlobalAccess3.html
+│   │   │       │   ├── structCUpti__ActivityGlobalAccess.html
+│   │   │       │   ├── structCUpti__ActivityGraphTrace2.html
+│   │   │       │   ├── structCUpti__ActivityGraphTrace.html
+│   │   │       │   ├── structCUpti__Activity.html
+│   │   │       │   ├── structCUpti__ActivityInstantaneousEvent.html
+│   │   │       │   ├── structCUpti__ActivityInstantaneousEventInstance.html
+│   │   │       │   ├── structCUpti__ActivityInstantaneousMetric.html
+│   │   │       │   ├── structCUpti__ActivityInstantaneousMetricInstance.html
+│   │   │       │   ├── structCUpti__ActivityInstructionCorrelation.html
+│   │   │       │   ├── structCUpti__ActivityInstructionExecution.html
+│   │   │       │   ├── structCUpti__ActivityJit2.html
+│   │   │       │   ├── structCUpti__ActivityJit.html
+│   │   │       │   ├── structCUpti__ActivityKernel2.html
+│   │   │       │   ├── structCUpti__ActivityKernel3.html
+│   │   │       │   ├── structCUpti__ActivityKernel4.html
+│   │   │       │   ├── structCUpti__ActivityKernel5.html
+│   │   │       │   ├── structCUpti__ActivityKernel6.html
+│   │   │       │   ├── structCUpti__ActivityKernel7.html
+│   │   │       │   ├── structCUpti__ActivityKernel8.html
+│   │   │       │   ├── structCUpti__ActivityKernel9.html
+│   │   │       │   ├── structCUpti__ActivityKernel.html
+│   │   │       │   ├── structCUpti__ActivityMarker2.html
+│   │   │       │   ├── structCUpti__ActivityMarkerData.html
+│   │   │       │   ├── structCUpti__ActivityMarker.html
+│   │   │       │   ├── structCUpti__ActivityMemcpy3.html
+│   │   │       │   ├── structCUpti__ActivityMemcpy4.html
+│   │   │       │   ├── structCUpti__ActivityMemcpy5.html
+│   │   │       │   ├── structCUpti__ActivityMemcpy.html
+│   │   │       │   ├── structCUpti__ActivityMemcpyPtoP2.html
+│   │   │       │   ├── structCUpti__ActivityMemcpyPtoP3.html
+│   │   │       │   ├── structCUpti__ActivityMemcpyPtoP4.html
+│   │   │       │   ├── structCUpti__ActivityMemcpyPtoP.html
+│   │   │       │   ├── structCUpti__ActivityMemory2.html
+│   │   │       │   ├── structCUpti__ActivityMemory3.html
+│   │   │       │   ├── structCUpti__ActivityMemory.html
+│   │   │       │   ├── structCUpti__ActivityMemoryPool2.html
+│   │   │       │   ├── structCUpti__ActivityMemoryPool.html
+│   │   │       │   ├── structCUpti__ActivityMemset2.html
+│   │   │       │   ├── structCUpti__ActivityMemset3.html
+│   │   │       │   ├── structCUpti__ActivityMemset4.html
+│   │   │       │   ├── structCUpti__ActivityMemset.html
+│   │   │       │   ├── structCUpti__ActivityMetric.html
+│   │   │       │   ├── structCUpti__ActivityMetricInstance.html
+│   │   │       │   ├── structCUpti__ActivityModule.html
+│   │   │       │   ├── structCUpti__ActivityName.html
+│   │   │       │   ├── structCUpti__ActivityNvLink2.html
+│   │   │       │   ├── structCUpti__ActivityNvLink3.html
+│   │   │       │   ├── structCUpti__ActivityNvLink4.html
+│   │   │       │   ├── structCUpti__ActivityNvLink.html
+│   │   │       │   ├── structCUpti__ActivityOpenAccData.html
+│   │   │       │   ├── structCUpti__ActivityOpenAcc.html
+│   │   │       │   ├── structCUpti__ActivityOpenAccLaunch.html
+│   │   │       │   ├── structCUpti__ActivityOpenAccOther.html
+│   │   │       │   ├── structCUpti__ActivityOpenMp.html
+│   │   │       │   ├── structCUpti__ActivityOverhead2.html
+│   │   │       │   ├── structCUpti__ActivityOverhead3.html
+│   │   │       │   ├── structCUpti__ActivityOverheadCommandBufferFullData.html
+│   │   │       │   ├── structCUpti__ActivityOverhead.html
+│   │   │       │   ├── structCUpti__ActivityPcie.html
+│   │   │       │   ├── structCUpti__ActivityPCSampling2.html
+│   │   │       │   ├── structCUpti__ActivityPCSampling3.html
+│   │   │       │   ├── structCUpti__ActivityPCSamplingConfig.html
+│   │   │       │   ├── structCUpti__ActivityPCSampling.html
+│   │   │       │   ├── structCUpti__ActivityPCSamplingRecordInfo.html
+│   │   │       │   ├── structCUpti__ActivityPreemption.html
+│   │   │       │   ├── structCUpti__ActivitySharedAccess.html
+│   │   │       │   ├── structCUpti__ActivitySourceLocator.html
+│   │   │       │   ├── structCUpti__ActivityStream.html
+│   │   │       │   ├── structCUpti__ActivitySynchronization.html
+│   │   │       │   ├── structCUpti__ActivityUnifiedMemoryCounter2.html
+│   │   │       │   ├── structCUpti__ActivityUnifiedMemoryCounterConfig.html
+│   │   │       │   ├── structCUpti__ActivityUnifiedMemoryCounter.html
+│   │   │       │   ├── structCUpti__CallbackData.html
+│   │   │       │   ├── structCUpti__EventGroupSet.html
+│   │   │       │   ├── structCUpti__EventGroupSets.html
+│   │   │       │   ├── structCUpti__GetCubinCrcParams.html
+│   │   │       │   ├── structCUpti__GetSassToSourceCorrelationParams.html
+│   │   │       │   ├── structCUpti__GraphData.html
+│   │   │       │   ├── structCUpti__ModuleResourceData.html
+│   │   │       │   ├── structCUpti__NvtxData.html
+│   │   │       │   ├── structCUpti__PCSamplingConfigurationInfo.html
+│   │   │       │   ├── structCUpti__PCSamplingConfigurationInfoParams.html
+│   │   │       │   ├── structCUpti__PCSamplingData.html
+│   │   │       │   ├── structCUpti__PCSamplingDisableParams.html
+│   │   │       │   ├── structCUpti__PCSamplingEnableParams.html
+│   │   │       │   ├── structCUpti__PCSamplingGetDataParams.html
+│   │   │       │   ├── structCUpti__PCSamplingGetNumStallReasonsParams.html
+│   │   │       │   ├── structCUpti__PCSamplingGetStallReasonsParams.html
+│   │   │       │   ├── structCUpti__PCSamplingPCData.html
+│   │   │       │   ├── structCUpti__PCSamplingStallReason.html
+│   │   │       │   ├── structCUpti__PCSamplingStartParams.html
+│   │   │       │   ├── structCUpti__PCSamplingStopParams.html
+│   │   │       │   ├── structCUpti__Profiler__BeginPass__Params.html
+│   │   │       │   ├── structCUpti__Profiler__BeginSession__Params.html
+│   │   │       │   ├── structCUpti__Profiler__CounterDataImage__CalculateScratchBufferSize__Params.html
+│   │   │       │   ├── structCUpti__Profiler__CounterDataImage__CalculateSize__Params.html
+│   │   │       │   ├── structCUpti__Profiler__CounterDataImage__Initialize__Params.html
+│   │   │       │   ├── structCUpti__Profiler__CounterDataImage__InitializeScratchBuffer__Params.html
+│   │   │       │   ├── structCUpti__Profiler__CounterDataImageOptions.html
+│   │   │       │   ├── structCUpti__Profiler__DeInitialize__Params.html
+│   │   │       │   ├── structCUpti__Profiler__DeviceSupported__Params.html
+│   │   │       │   ├── structCUpti__Profiler__DisableProfiling__Params.html
+│   │   │       │   ├── structCUpti__Profiler__EnableProfiling__Params.html
+│   │   │       │   ├── structCUpti__Profiler__EndPass__Params.html
+│   │   │       │   ├── structCUpti__Profiler__EndSession__Params.html
+│   │   │       │   ├── structCUpti__Profiler__FlushCounterData__Params.html
+│   │   │       │   ├── structCUpti__Profiler__GetCounterAvailability__Params.html
+│   │   │       │   ├── structCUpti__Profiler__Initialize__Params.html
+│   │   │       │   ├── structCUpti__Profiler__IsPassCollected__Params.html
+│   │   │       │   ├── structCUpti__Profiler__PopRange__Params.html
+│   │   │       │   ├── structCUpti__Profiler__PushRange__Params.html
+│   │   │       │   ├── structCUpti__Profiler__SetConfig__Params.html
+│   │   │       │   ├── structCUpti__Profiler__UnsetConfig__Params.html
+│   │   │       │   ├── structCUpti__ResourceData.html
+│   │   │       │   ├── structCUpti__SassMetrics__Config.html
+│   │   │       │   ├── structCUpti__SassMetrics__Data.html
+│   │   │       │   ├── structCUpti__SassMetricsDisable__Params.html
+│   │   │       │   ├── structCUpti__SassMetricsEnable__Params.html
+│   │   │       │   ├── structCUpti__SassMetricsFlushData__Params.html
+│   │   │       │   ├── structCUpti__SassMetricsGetDataProperties__Params.html
+│   │   │       │   ├── structCUpti__SassMetrics__GetMetrics__Params.html
+│   │   │       │   ├── structCUpti__SassMetrics__GetNumOfMetrics__Params.html
+│   │   │       │   ├── structCUpti__SassMetrics__GetProperties__Params.html
+│   │   │       │   ├── structCUpti__SassMetrics__InstanceValue.html
+│   │   │       │   ├── structCUpti__SassMetrics__MetricDetails.html
+│   │   │       │   ├── structCUpti__SassMetricsSetConfig__Params.html
+│   │   │       │   ├── structCUpti__SassMetricsUnsetConfig__Params.html
+│   │   │       │   ├── structCUpti__StateData.html
+│   │   │       │   ├── structCUpti__StreamAttrData.html
+│   │   │       │   ├── structCUpti__SynchronizeData.html
+│   │   │       │   ├── structNV_1_1Cupti_1_1Checkpoint_1_1CUpti__Checkpoint.html
+│   │   │       │   ├── unionCUpti__ActivityObjectKindId.html
+│   │   │       │   └── unionCUpti__MetricValue.html
+│   │   │       ├── copyright-and-licenses
+│   │   │       │   └── index.html
+│   │   │       ├── genindex.html
+│   │   │       ├── index.html
+│   │   │       ├── library-support
+│   │   │       │   └── library-support.html
+│   │   │       ├── main
+│   │   │       │   └── main.html
+│   │   │       ├── notices-header
+│   │   │       │   └── notices-header.html
+│   │   │       ├── objects.inv
+│   │   │       ├── overview
+│   │   │       │   └── overview.html
+│   │   │       ├── project.json
+│   │   │       ├── release-notes
+│   │   │       │   └── release-notes.html
+│   │   │       ├── search.html
+│   │   │       ├── searchindex.js
+│   │   │       ├── special-configurations
+│   │   │       │   └── special-configurations.html
+│   │   │       ├── _sphinx_design_static
+│   │   │       │   ├── design-style.b7bb847fb20b106c3d81b95245e65545.min.css
+│   │   │       │   └── design-tabs.js
+│   │   │       ├── _static
+│   │   │       │   ├── api-styles.css
+│   │   │       │   ├── api-styles-dark.css
+│   │   │       │   ├── basic.css
+│   │   │       │   ├── css
+│   │   │       │   │   ├── badge_only.css
+│   │   │       │   │   ├── fonts
+│   │   │       │   │   │   ├── fontawesome-webfont.eot
+│   │   │       │   │   │   ├── fontawesome-webfont.svg
+│   │   │       │   │   │   ├── fontawesome-webfont.ttf
+│   │   │       │   │   │   ├── fontawesome-webfont.woff
+│   │   │       │   │   │   ├── fontawesome-webfont.woff2
+│   │   │       │   │   │   ├── lato-bold-italic.woff
+│   │   │       │   │   │   ├── lato-bold-italic.woff2
+│   │   │       │   │   │   ├── lato-bold.woff
+│   │   │       │   │   │   ├── lato-bold.woff2
+│   │   │       │   │   │   ├── lato-normal-italic.woff
+│   │   │       │   │   │   ├── lato-normal-italic.woff2
+│   │   │       │   │   │   ├── lato-normal.woff
+│   │   │       │   │   │   ├── lato-normal.woff2
+│   │   │       │   │   │   ├── Roboto-Slab-Bold.woff
+│   │   │       │   │   │   ├── Roboto-Slab-Bold.woff2
+│   │   │       │   │   │   ├── Roboto-Slab-Regular.woff
+│   │   │       │   │   │   └── Roboto-Slab-Regular.woff2
+│   │   │       │   │   └── theme.css
+│   │   │       │   ├── design-style.b7bb847fb20b106c3d81b95245e65545.min.css
+│   │   │       │   ├── design-tabs.js
+│   │   │       │   ├── doctools.js
+│   │   │       │   ├── documentation_options.js
+│   │   │       │   ├── favicon.ico
+│   │   │       │   ├── file.png
+│   │   │       │   ├── jquery-3.5.1.js
+│   │   │       │   ├── jquery.js
+│   │   │       │   ├── js
+│   │   │       │   │   ├── badge_only.js
+│   │   │       │   │   ├── html5shiv.min.js
+│   │   │       │   │   ├── html5shiv-printshiv.min.js
+│   │   │       │   │   └── theme.js
+│   │   │       │   ├── language_data.js
+│   │   │       │   ├── Logo_and_CUDA.png
+│   │   │       │   ├── lunr.min.js
+│   │   │       │   ├── lunr_search.js
+│   │   │       │   ├── main_ov_logo_rect.png
+│   │   │       │   ├── main_ov_logo_square.png
+│   │   │       │   ├── mermaid-init.js
+│   │   │       │   ├── minus.png
+│   │   │       │   ├── NVIDIA-LogoBlack.svg
+│   │   │       │   ├── NVIDIA-LogoWhite.svg
+│   │   │       │   ├── omni-style.css
+│   │   │       │   ├── omni-style-dark.css
+│   │   │       │   ├── plus.png
+│   │   │       │   ├── pygments.css
+│   │   │       │   ├── searchtools.js
+│   │   │       │   ├── social-media.js
+│   │   │       │   ├── theme-setter.js
+│   │   │       │   ├── theme-switcher-general.css
+│   │   │       │   ├── twemoji.css
+│   │   │       │   ├── twemoji.js
+│   │   │       │   ├── underscore-1.13.1.js
+│   │   │       │   ├── underscore.js
+│   │   │       │   └── version.js
+│   │   │       └── VERSION
+│   │   └── samples
+│   │       ├── activity_trace_async
+│   │       │   ├── activity_trace_async.cu
+│   │       │   └── Makefile
+│   │       ├── autorange_profiling
+│   │       │   ├── auto_range_profiling.cu
+│   │       │   └── Makefile
+│   │       ├── callback_event
+│   │       │   ├── callback_event.cu
+│   │       │   └── Makefile
+│   │       ├── callback_metric
+│   │       │   ├── callback_metric.cu
+│   │       │   └── Makefile
+│   │       ├── callback_profiling
+│   │       │   ├── callback_profiling.cu
+│   │       │   └── Makefile
+│   │       ├── callback_timestamp
+│   │       │   ├── callback_timestamp.cu
+│   │       │   └── Makefile
+│   │       ├── checkpoint_kernels
+│   │       │   ├── checkpoint_kernels.cu
+│   │       │   └── Makefile
+│   │       ├── common
+│   │       │   ├── helper_cupti_activity.h
+│   │       │   └── helper_cupti.h
+│   │       ├── concurrent_profiling
+│   │       │   ├── concurrent_profiling.cu
+│   │       │   └── Makefile
+│   │       ├── cuda_graphs_trace
+│   │       │   ├── cuda_graphs_trace.cu
+│   │       │   └── Makefile
+│   │       ├── cuda_memory_trace
+│   │       │   ├── Makefile
+│   │       │   └── memory_trace.cu
+│   │       ├── cupti_correlation
+│   │       │   ├── cupti_correlation.cu
+│   │       │   └── Makefile
+│   │       ├── cupti_external_correlation
+│   │       │   ├── cupti_external_correlation.cu
+│   │       │   └── Makefile
+│   │       ├── cupti_finalize
+│   │       │   ├── cupti_finalize.cpp
+│   │       │   └── Makefile
+│   │       ├── cupti_metric_properties
+│   │       │   ├── cupti_metric_properties.cpp
+│   │       │   └── Makefile
+│   │       ├── cupti_nvtx
+│   │       │   ├── cupti_nvtx.cu
+│   │       │   └── Makefile
+│   │       ├── cupti_query
+│   │       │   ├── cupti_query.cpp
+│   │       │   └── Makefile
+│   │       ├── cupti_trace_injection
+│   │       │   ├── cupti_trace_injection.cpp
+│   │       │   ├── Makefile
+│   │       │   └── README.txt
+│   │       ├── event_multi_gpu
+│   │       │   ├── event_multi_gpu.cu
+│   │       │   └── Makefile
+│   │       ├── event_sampling
+│   │       │   ├── event_sampling.cu
+│   │       │   └── Makefile
+│   │       ├── extensions
+│   │       │   ├── include
+│   │       │   │   ├── c_util
+│   │       │   │   │   ├── FileOp.h
+│   │       │   │   │   └── ScopeExit.h
+│   │       │   │   └── profilerhost_util
+│   │       │   │       ├── Eval.h
+│   │       │   │       ├── List.h
+│   │       │   │       ├── Metric.h
+│   │       │   │       ├── Parser.h
+│   │       │   │       └── Utils.h
+│   │       │   └── src
+│   │       │       └── profilerhost_util
+│   │       │           ├── Eval.cpp
+│   │       │           ├── List.cpp
+│   │       │           ├── Makefile
+│   │       │           └── Metric.cpp
+│   │       ├── nested_range_profiling
+│   │       │   ├── Makefile
+│   │       │   └── nested_range_profiling.cu
+│   │       ├── nvlink_bandwidth
+│   │       │   ├── Makefile
+│   │       │   └── nvlink_bandwidth.cu
+│   │       ├── openacc_trace
+│   │       │   ├── Makefile
+│   │       │   ├── openacc_app.cpp
+│   │       │   └── openacc_trace.cpp
+│   │       ├── pc_sampling
+│   │       │   ├── Makefile
+│   │       │   └── pc_sampling.cu
+│   │       ├── pc_sampling_continuous
+│   │       │   ├── libpc_sampling_continuous.pl
+│   │       │   ├── Makefile
+│   │       │   ├── pc_sampling_continuous.cpp
+│   │       │   └── README.txt
+│   │       ├── pc_sampling_start_stop
+│   │       │   ├── Makefile
+│   │       │   └── pc_sampling_start_stop.cu
+│   │       ├── pc_sampling_utility
+│   │       │   ├── Makefile
+│   │       │   ├── pc_sampling_utility.cpp
+│   │       │   ├── pc_sampling_utility_helper.h
+│   │       │   └── README.txt
+│   │       ├── profiling_injection
+│   │       │   ├── complex_target.cu
+│   │       │   ├── injection.cpp
+│   │       │   ├── Makefile
+│   │       │   ├── README.txt
+│   │       │   └── simple_target.cu
+│   │       ├── sass_metrics
+│   │       │   ├── Makefile
+│   │       │   └── sass_metrics.cu
+│   │       ├── sass_source_map
+│   │       │   ├── Makefile
+│   │       │   └── sass_source_map.cu
+│   │       ├── unified_memory
+│   │       │   ├── Makefile
+│   │       │   └── unified_memory.cu
+│   │       └── userrange_profiling
+│   │           ├── Makefile
+│   │           └── user_range_profiling.cu
+│   └── Debugger
+│       ├── include
+│       │   ├── cudacoredump.h
+│       │   ├── cudadebugger.h
+│       │   ├── cuda_stdint.h
+│       │   └── libcudacore.h
+│       ├── lib64
+│       └── Readme.txt
+├── gds
+│   ├── cufile.json
+│   └── README
+├── include -> targets/x86_64-linux/include
+├── lib64 -> targets/x86_64-linux/lib
+├── nvml
+│   └── example
+│       ├── example.c
+│       ├── Makefile
+│       ├── README.txt
+│       └── supportedVgpus.c
+├── nvvm
+│   ├── bin
+│   │   └── cicc
+│   ├── include
+│   │   └── nvvm.h
+│   ├── lib64
+│   │   ├── libnvvm.so -> libnvvm.so.4
+│   │   ├── libnvvm.so.4 -> libnvvm.so.4.0.0
+│   │   └── libnvvm.so.4.0.0
+│   └── libdevice
+│       └── libdevice.10.bc
+├── share
+│   └── gdb
+│       ├── python
+│       │   └── gdb
+│       │       ├── command
+│       │       │   ├── explore.py
+│       │       │   ├── frame_filters.py
+│       │       │   ├── __init__.py
+│       │       │   ├── pretty_printers.py
+│       │       │   ├── prompt.py
+│       │       │   ├── type_printers.py
+│       │       │   ├── unwinders.py
+│       │       │   └── xmethods.py
+│       │       ├── disassembler.py
+│       │       ├── FrameDecorator.py
+│       │       ├── FrameIterator.py
+│       │       ├── frames.py
+│       │       ├── function
+│       │       │   ├── as_string.py
+│       │       │   ├── caller_is.py
+│       │       │   ├── __init__.py
+│       │       │   └── strfns.py
+│       │       ├── __init__.py
+│       │       ├── printer
+│       │       │   ├── bound_registers.py
+│       │       │   └── __init__.py
+│       │       ├── printing.py
+│       │       ├── prompt.py
+│       │       ├── styling.py
+│       │       ├── types.py
+│       │       ├── unwinder.py
+│       │       └── xmethod.py
+│       ├── syscalls
+│       │   ├── aarch64-linux.xml
+│       │   ├── amd64-linux.xml
+│       │   ├── arm-linux.xml
+│       │   ├── freebsd.xml
+│       │   ├── gdb-syscalls.dtd
+│       │   ├── i386-linux.xml
+│       │   ├── mips-n32-linux.xml
+│       │   ├── mips-n64-linux.xml
+│       │   ├── mips-o32-linux.xml
+│       │   ├── netbsd.xml
+│       │   ├── ppc64-linux.xml
+│       │   ├── ppc-linux.xml
+│       │   ├── s390-linux.xml
+│       │   ├── s390x-linux.xml
+│       │   ├── sparc64-linux.xml
+│       │   └── sparc-linux.xml
+│       └── system-gdbinit
+│           ├── elinos.py
+│           └── wrs-linux.py
+├── src
+│   ├── cusparse_fortran.c
+│   ├── cusparse_fortran_common.h
+│   ├── cusparse_fortran.h
+│   ├── fortran.c
+│   ├── fortran_common.h
+│   ├── fortran.h
+│   ├── fortran_thunking.c
+│   └── fortran_thunking.h
+└── targets
+    └── x86_64-linux
+        ├── include
+        │   ├── builtin_types.h
+        │   ├── channel_descriptor.h
+        │   ├── CL
+        │   │   ├── cl_egl.h
+        │   │   ├── cl_ext.h
+        │   │   ├── cl_gl_ext.h
+        │   │   ├── cl_gl.h
+        │   │   ├── cl.h
+        │   │   ├── cl.hpp
+        │   │   ├── cl_platform.h
+        │   │   ├── cl_version.h
+        │   │   └── opencl.h
+        │   ├── common_functions.h
+        │   ├── cooperative_groups
+        │   │   ├── details
+        │   │   │   ├── async.h
+        │   │   │   ├── coalesced_reduce.h
+        │   │   │   ├── coalesced_scan.h
+        │   │   │   ├── driver_abi.h
+        │   │   │   ├── functional.h
+        │   │   │   ├── helpers.h
+        │   │   │   ├── info.h
+        │   │   │   ├── invoke.h
+        │   │   │   ├── memory.h
+        │   │   │   ├── partitioning.h
+        │   │   │   ├── reduce.h
+        │   │   │   ├── scan.h
+        │   │   │   └── sync.h
+        │   │   ├── memcpy_async.h
+        │   │   ├── reduce.h
+        │   │   └── scan.h
+        │   ├── cooperative_groups.h
+        │   ├── crt
+        │   │   ├── common_functions.h
+        │   │   ├── cudacc_ext.h
+        │   │   ├── device_double_functions.h
+        │   │   ├── device_double_functions.hpp
+        │   │   ├── device_functions.h
+        │   │   ├── device_functions.hpp
+        │   │   ├── func_macro.h
+        │   │   ├── host_config.h
+        │   │   ├── host_defines.h
+        │   │   ├── host_runtime.h
+        │   │   ├── math_functions.h
+        │   │   ├── math_functions.hpp
+        │   │   ├── mma.h
+        │   │   ├── mma.hpp
+        │   │   ├── nvfunctional
+        │   │   ├── sm_70_rt.h
+        │   │   ├── sm_70_rt.hpp
+        │   │   ├── sm_80_rt.h
+        │   │   ├── sm_80_rt.hpp
+        │   │   ├── sm_90_rt.h
+        │   │   ├── sm_90_rt.hpp
+        │   │   └── storage_class.h
+        │   ├── cub
+        │   │   ├── agent
+        │   │   │   ├── agent_adjacent_difference.cuh
+        │   │   │   ├── agent_batch_memcpy.cuh
+        │   │   │   ├── agent_for.cuh
+        │   │   │   ├── agent_histogram.cuh
+        │   │   │   ├── agent_merge_sort.cuh
+        │   │   │   ├── agent_radix_sort_downsweep.cuh
+        │   │   │   ├── agent_radix_sort_histogram.cuh
+        │   │   │   ├── agent_radix_sort_onesweep.cuh
+        │   │   │   ├── agent_radix_sort_upsweep.cuh
+        │   │   │   ├── agent_reduce_by_key.cuh
+        │   │   │   ├── agent_reduce.cuh
+        │   │   │   ├── agent_rle.cuh
+        │   │   │   ├── agent_scan_by_key.cuh
+        │   │   │   ├── agent_scan.cuh
+        │   │   │   ├── agent_segmented_radix_sort.cuh
+        │   │   │   ├── agent_segment_fixup.cuh
+        │   │   │   ├── agent_select_if.cuh
+        │   │   │   ├── agent_spmv_orig.cuh
+        │   │   │   ├── agent_sub_warp_merge_sort.cuh
+        │   │   │   ├── agent_three_way_partition.cuh
+        │   │   │   ├── agent_unique_by_key.cuh
+        │   │   │   └── single_pass_scan_operators.cuh
+        │   │   ├── block
+        │   │   │   ├── block_adjacent_difference.cuh
+        │   │   │   ├── block_discontinuity.cuh
+        │   │   │   ├── block_exchange.cuh
+        │   │   │   ├── block_histogram.cuh
+        │   │   │   ├── block_load.cuh
+        │   │   │   ├── block_merge_sort.cuh
+        │   │   │   ├── block_radix_rank.cuh
+        │   │   │   ├── block_radix_sort.cuh
+        │   │   │   ├── block_raking_layout.cuh
+        │   │   │   ├── block_reduce.cuh
+        │   │   │   ├── block_run_length_decode.cuh
+        │   │   │   ├── block_scan.cuh
+        │   │   │   ├── block_shuffle.cuh
+        │   │   │   ├── block_store.cuh
+        │   │   │   ├── radix_rank_sort_operations.cuh
+        │   │   │   └── specializations
+        │   │   │       ├── block_histogram_atomic.cuh
+        │   │   │       ├── block_histogram_sort.cuh
+        │   │   │       ├── block_reduce_raking_commutative_only.cuh
+        │   │   │       ├── block_reduce_raking.cuh
+        │   │   │       ├── block_reduce_warp_reductions.cuh
+        │   │   │       ├── block_scan_raking.cuh
+        │   │   │       └── block_scan_warp_scans.cuh
+        │   │   ├── cmake
+        │   │   ├── config.cuh
+        │   │   ├── cub.cuh
+        │   │   ├── detail
+        │   │   │   ├── choose_offset.cuh
+        │   │   │   ├── cpp_compatibility.cuh
+        │   │   │   ├── detect_cuda_runtime.cuh
+        │   │   │   ├── device_double_buffer.cuh
+        │   │   │   ├── device_synchronize.cuh
+        │   │   │   ├── strong_load.cuh
+        │   │   │   ├── strong_store.cuh
+        │   │   │   ├── temporary_storage.cuh
+        │   │   │   ├── type_traits.cuh
+        │   │   │   └── uninitialized_copy.cuh
+        │   │   ├── device
+        │   │   │   ├── device_adjacent_difference.cuh
+        │   │   │   ├── device_copy.cuh
+        │   │   │   ├── device_for.cuh
+        │   │   │   ├── device_histogram.cuh
+        │   │   │   ├── device_memcpy.cuh
+        │   │   │   ├── device_merge_sort.cuh
+        │   │   │   ├── device_partition.cuh
+        │   │   │   ├── device_radix_sort.cuh
+        │   │   │   ├── device_reduce.cuh
+        │   │   │   ├── device_run_length_encode.cuh
+        │   │   │   ├── device_scan.cuh
+        │   │   │   ├── device_segmented_radix_sort.cuh
+        │   │   │   ├── device_segmented_reduce.cuh
+        │   │   │   ├── device_segmented_sort.cuh
+        │   │   │   ├── device_select.cuh
+        │   │   │   ├── device_spmv.cuh
+        │   │   │   └── dispatch
+        │   │   │       ├── dispatch_adjacent_difference.cuh
+        │   │   │       ├── dispatch_batch_memcpy.cuh
+        │   │   │       ├── dispatch_for.cuh
+        │   │   │       ├── dispatch_histogram.cuh
+        │   │   │       ├── dispatch_merge_sort.cuh
+        │   │   │       ├── dispatch_radix_sort.cuh
+        │   │   │       ├── dispatch_reduce_by_key.cuh
+        │   │   │       ├── dispatch_reduce.cuh
+        │   │   │       ├── dispatch_rle.cuh
+        │   │   │       ├── dispatch_scan_by_key.cuh
+        │   │   │       ├── dispatch_scan.cuh
+        │   │   │       ├── dispatch_segmented_sort.cuh
+        │   │   │       ├── dispatch_select_if.cuh
+        │   │   │       ├── dispatch_spmv_orig.cuh
+        │   │   │       ├── dispatch_three_way_partition.cuh
+        │   │   │       ├── dispatch_unique_by_key.cuh
+        │   │   │       └── tuning
+        │   │   │           ├── tuning_for.cuh
+        │   │   │           ├── tuning_histogram.cuh
+        │   │   │           ├── tuning_reduce_by_key.cuh
+        │   │   │           ├── tuning_run_length_encode.cuh
+        │   │   │           ├── tuning_scan_by_key.cuh
+        │   │   │           ├── tuning_scan.cuh
+        │   │   │           ├── tuning_select_if.cuh
+        │   │   │           ├── tuning_three_way_partition.cuh
+        │   │   │           └── tuning_unique_by_key.cuh
+        │   │   ├── grid
+        │   │   │   ├── grid_barrier.cuh
+        │   │   │   ├── grid_even_share.cuh
+        │   │   │   ├── grid_mapping.cuh
+        │   │   │   └── grid_queue.cuh
+        │   │   ├── host
+        │   │   │   └── mutex.cuh
+        │   │   ├── iterator
+        │   │   │   ├── arg_index_input_iterator.cuh
+        │   │   │   ├── cache_modified_input_iterator.cuh
+        │   │   │   ├── cache_modified_output_iterator.cuh
+        │   │   │   ├── constant_input_iterator.cuh
+        │   │   │   ├── counting_input_iterator.cuh
+        │   │   │   ├── discard_output_iterator.cuh
+        │   │   │   ├── tex_obj_input_iterator.cuh
+        │   │   │   ├── tex_ref_input_iterator.cuh
+        │   │   │   └── transform_input_iterator.cuh
+        │   │   ├── thread
+        │   │   │   ├── thread_load.cuh
+        │   │   │   ├── thread_operators.cuh
+        │   │   │   ├── thread_reduce.cuh
+        │   │   │   ├── thread_scan.cuh
+        │   │   │   ├── thread_search.cuh
+        │   │   │   ├── thread_sort.cuh
+        │   │   │   └── thread_store.cuh
+        │   │   ├── util_allocator.cuh
+        │   │   ├── util_arch.cuh
+        │   │   ├── util_compiler.cuh
+        │   │   ├── util_cpp_dialect.cuh
+        │   │   ├── util_debug.cuh
+        │   │   ├── util_deprecated.cuh
+        │   │   ├── util_device.cuh
+        │   │   ├── util_macro.cuh
+        │   │   ├── util_math.cuh
+        │   │   ├── util_namespace.cuh
+        │   │   ├── util_ptx.cuh
+        │   │   ├── util_temporary_storage.cuh
+        │   │   ├── util_type.cuh
+        │   │   ├── version.cuh
+        │   │   └── warp
+        │   │       ├── specializations
+        │   │       │   ├── warp_exchange_shfl.cuh
+        │   │       │   ├── warp_exchange_smem.cuh
+        │   │       │   ├── warp_reduce_shfl.cuh
+        │   │       │   ├── warp_reduce_smem.cuh
+        │   │       │   ├── warp_scan_shfl.cuh
+        │   │       │   └── warp_scan_smem.cuh
+        │   │       ├── warp_exchange.cuh
+        │   │       ├── warp_load.cuh
+        │   │       ├── warp_merge_sort.cuh
+        │   │       ├── warp_reduce.cuh
+        │   │       ├── warp_scan.cuh
+        │   │       └── warp_store.cuh
+        │   ├── cublas_api.h
+        │   ├── cublas.h
+        │   ├── cublasLt.h
+        │   ├── cublas_v2.h
+        │   ├── cublasXt.h
+        │   ├── cuComplex.h
+        │   ├── cuda
+        │   │   ├── annotated_ptr
+        │   │   ├── atomic
+        │   │   ├── barrier
+        │   │   ├── __cccl_config
+        │   │   ├── discard_memory
+        │   │   ├── functional
+        │   │   ├── latch
+        │   │   ├── memory_resource
+        │   │   ├── pipeline
+        │   │   ├── ptx
+        │   │   ├── semaphore
+        │   │   ├── std
+        │   │   │   ├── __algorithm
+        │   │   │   ├── array
+        │   │   │   ├── atomic
+        │   │   │   ├── barrier
+        │   │   │   ├── bit
+        │   │   │   ├── cassert
+        │   │   │   ├── ccomplex
+        │   │   │   ├── cfloat
+        │   │   │   ├── chrono
+        │   │   │   ├── climits
+        │   │   │   ├── cmath
+        │   │   │   ├── complex
+        │   │   │   ├── concepts
+        │   │   │   ├── cstddef
+        │   │   │   ├── cstdint
+        │   │   │   ├── ctime
+        │   │   │   ├── detail
+        │   │   │   │   ├── __access_property
+        │   │   │   │   ├── __annotated_ptr
+        │   │   │   │   ├── __config
+        │   │   │   │   ├── libcxx
+        │   │   │   │   │   └── include
+        │   │   │   │   │       ├── __algorithm
+        │   │   │   │   │       │   ├── adjacent_find.h
+        │   │   │   │   │       │   ├── all_of.h
+        │   │   │   │   │       │   ├── any_of.h
+        │   │   │   │   │       │   ├── binary_search.h
+        │   │   │   │   │       │   ├── clamp.h
+        │   │   │   │   │       │   ├── comp.h
+        │   │   │   │   │       │   ├── comp_ref_type.h
+        │   │   │   │   │       │   ├── copy_backward.h
+        │   │   │   │   │       │   ├── copy.h
+        │   │   │   │   │       │   ├── copy_if.h
+        │   │   │   │   │       │   ├── copy_n.h
+        │   │   │   │   │       │   ├── count.h
+        │   │   │   │   │       │   ├── count_if.h
+        │   │   │   │   │       │   ├── equal.h
+        │   │   │   │   │       │   ├── equal_range.h
+        │   │   │   │   │       │   ├── fill.h
+        │   │   │   │   │       │   ├── fill_n.h
+        │   │   │   │   │       │   ├── find_end.h
+        │   │   │   │   │       │   ├── find_first_of.h
+        │   │   │   │   │       │   ├── find.h
+        │   │   │   │   │       │   ├── find_if.h
+        │   │   │   │   │       │   ├── find_if_not.h
+        │   │   │   │   │       │   ├── for_each.h
+        │   │   │   │   │       │   ├── for_each_n.h
+        │   │   │   │   │       │   ├── generate.h
+        │   │   │   │   │       │   ├── generate_n.h
+        │   │   │   │   │       │   ├── half_positive.h
+        │   │   │   │   │       │   ├── includes.h
+        │   │   │   │   │       │   ├── is_heap.h
+        │   │   │   │   │       │   ├── is_heap_until.h
+        │   │   │   │   │       │   ├── is_partitioned.h
+        │   │   │   │   │       │   ├── is_permutation.h
+        │   │   │   │   │       │   ├── is_sorted.h
+        │   │   │   │   │       │   ├── is_sorted_until.h
+        │   │   │   │   │       │   ├── iterator_operations.h
+        │   │   │   │   │       │   ├── iter_swap.h
+        │   │   │   │   │       │   ├── lexicographical_compare.h
+        │   │   │   │   │       │   ├── lower_bound.h
+        │   │   │   │   │       │   ├── make_heap.h
+        │   │   │   │   │       │   ├── make_projected.h
+        │   │   │   │   │       │   ├── max_element.h
+        │   │   │   │   │       │   ├── max.h
+        │   │   │   │   │       │   ├── merge.h
+        │   │   │   │   │       │   ├── min_element.h
+        │   │   │   │   │       │   ├── min.h
+        │   │   │   │   │       │   ├── minmax_element.h
+        │   │   │   │   │       │   ├── minmax.h
+        │   │   │   │   │       │   ├── mismatch.h
+        │   │   │   │   │       │   ├── move_backward.h
+        │   │   │   │   │       │   ├── move.h
+        │   │   │   │   │       │   ├── next_permutation.h
+        │   │   │   │   │       │   ├── none_of.h
+        │   │   │   │   │       │   ├── partial_sort_copy.h
+        │   │   │   │   │       │   ├── partial_sort.h
+        │   │   │   │   │       │   ├── partition_copy.h
+        │   │   │   │   │       │   ├── partition.h
+        │   │   │   │   │       │   ├── partition_point.h
+        │   │   │   │   │       │   ├── pop_heap.h
+        │   │   │   │   │       │   ├── prev_permutation.h
+        │   │   │   │   │       │   ├── push_heap.h
+        │   │   │   │   │       │   ├── ranges_iterator_concept.h
+        │   │   │   │   │       │   ├── remove_copy.h
+        │   │   │   │   │       │   ├── remove_copy_if.h
+        │   │   │   │   │       │   ├── remove.h
+        │   │   │   │   │       │   ├── remove_if.h
+        │   │   │   │   │       │   ├── replace_copy.h
+        │   │   │   │   │       │   ├── replace_copy_if.h
+        │   │   │   │   │       │   ├── replace.h
+        │   │   │   │   │       │   ├── replace_if.h
+        │   │   │   │   │       │   ├── reverse_copy.h
+        │   │   │   │   │       │   ├── reverse.h
+        │   │   │   │   │       │   ├── rotate_copy.h
+        │   │   │   │   │       │   ├── rotate.h
+        │   │   │   │   │       │   ├── search.h
+        │   │   │   │   │       │   ├── search_n.h
+        │   │   │   │   │       │   ├── set_difference.h
+        │   │   │   │   │       │   ├── set_intersection.h
+        │   │   │   │   │       │   ├── set_symmetric_difference.h
+        │   │   │   │   │       │   ├── set_union.h
+        │   │   │   │   │       │   ├── shift_left.h
+        │   │   │   │   │       │   ├── shift_right.h
+        │   │   │   │   │       │   ├── sift_down.h
+        │   │   │   │   │       │   ├── sort_heap.h
+        │   │   │   │   │       │   ├── swap_ranges.h
+        │   │   │   │   │       │   ├── transform.h
+        │   │   │   │   │       │   ├── unique_copy.h
+        │   │   │   │   │       │   ├── unique.h
+        │   │   │   │   │       │   ├── unwrap_iter.h
+        │   │   │   │   │       │   └── upper_bound.h
+        │   │   │   │   │       ├── algorithm
+        │   │   │   │   │       ├── any
+        │   │   │   │   │       ├── array
+        │   │   │   │   │       ├── __assert
+        │   │   │   │   │       ├── atomic
+        │   │   │   │   │       ├── __availability
+        │   │   │   │   │       ├── barrier
+        │   │   │   │   │       ├── bit
+        │   │   │   │   │       ├── __bit_reference
+        │   │   │   │   │       ├── bitset
+        │   │   │   │   │       ├── __bsd_locale_defaults.h
+        │   │   │   │   │       ├── __bsd_locale_fallbacks.h
+        │   │   │   │   │       ├── cassert
+        │   │   │   │   │       ├── __cccl
+        │   │   │   │   │       │   ├── compiler.h
+        │   │   │   │   │       │   ├── diagnostic.h
+        │   │   │   │   │       │   ├── dialect.h
+        │   │   │   │   │       │   ├── execution_space.h
+        │   │   │   │   │       │   ├── ptx_isa.h
+        │   │   │   │   │       │   ├── system_header.h
+        │   │   │   │   │       │   ├── version.h
+        │   │   │   │   │       │   └── visibility.h
+        │   │   │   │   │       ├── __cccl_config
+        │   │   │   │   │       ├── ccomplex
+        │   │   │   │   │       ├── cctype
+        │   │   │   │   │       ├── cerrno
+        │   │   │   │   │       ├── cfenv
+        │   │   │   │   │       ├── cfloat
+        │   │   │   │   │       ├── charconv
+        │   │   │   │   │       ├── chrono
+        │   │   │   │   │       ├── cinttypes
+        │   │   │   │   │       ├── ciso646
+        │   │   │   │   │       ├── climits
+        │   │   │   │   │       ├── clocale
+        │   │   │   │   │       ├── cmath
+        │   │   │   │   │       ├── codecvt
+        │   │   │   │   │       ├── compare
+        │   │   │   │   │       ├── complex
+        │   │   │   │   │       ├── complex.h
+        │   │   │   │   │       ├── __concepts
+        │   │   │   │   │       │   ├── arithmetic.h
+        │   │   │   │   │       │   ├── assignable.h
+        │   │   │   │   │       │   ├── boolean_testable.h
+        │   │   │   │   │       │   ├── class_or_enum.h
+        │   │   │   │   │       │   ├── common_reference_with.h
+        │   │   │   │   │       │   ├── common_with.h
+        │   │   │   │   │       │   ├── __concept_macros.h
+        │   │   │   │   │       │   ├── constructible.h
+        │   │   │   │   │       │   ├── convertible_to.h
+        │   │   │   │   │       │   ├── copyable.h
+        │   │   │   │   │       │   ├── derived_from.h
+        │   │   │   │   │       │   ├── destructible.h
+        │   │   │   │   │       │   ├── different_from.h
+        │   │   │   │   │       │   ├── equality_comparable.h
+        │   │   │   │   │       │   ├── invocable.h
+        │   │   │   │   │       │   ├── movable.h
+        │   │   │   │   │       │   ├── _One_of.h
+        │   │   │   │   │       │   ├── predicate.h
+        │   │   │   │   │       │   ├── regular.h
+        │   │   │   │   │       │   ├── relation.h
+        │   │   │   │   │       │   ├── same_as.h
+        │   │   │   │   │       │   ├── semiregular.h
+        │   │   │   │   │       │   ├── swappable.h
+        │   │   │   │   │       │   └── totally_ordered.h
+        │   │   │   │   │       ├── concepts
+        │   │   │   │   │       ├── condition_variable
+        │   │   │   │   │       ├── __config
+        │   │   │   │   │       ├── __config_site.in
+        │   │   │   │   │       ├── csetjmp
+        │   │   │   │   │       ├── csignal
+        │   │   │   │   │       ├── cstdarg
+        │   │   │   │   │       ├── cstdbool
+        │   │   │   │   │       ├── cstddef
+        │   │   │   │   │       ├── cstdint
+        │   │   │   │   │       ├── cstdio
+        │   │   │   │   │       ├── cstdlib
+        │   │   │   │   │       ├── cstring
+        │   │   │   │   │       ├── ctgmath
+        │   │   │   │   │       ├── ctime
+        │   │   │   │   │       ├── ctype.h
+        │   │   │   │   │       ├── __cuda
+        │   │   │   │   │       │   ├── atomic.h
+        │   │   │   │   │       │   ├── atomic_prelude.h
+        │   │   │   │   │       │   ├── barrier.h
+        │   │   │   │   │       │   ├── chrono.h
+        │   │   │   │   │       │   ├── climits_prelude.h
+        │   │   │   │   │       │   ├── cmath_nvbf16.h
+        │   │   │   │   │       │   ├── cmath_nvfp16.h
+        │   │   │   │   │       │   ├── complex_nvbf16.h
+        │   │   │   │   │       │   ├── complex_nvfp16.h
+        │   │   │   │   │       │   ├── cstddef_prelude.h
+        │   │   │   │   │       │   ├── cstdint_prelude.h
+        │   │   │   │   │       │   ├── latch.h
+        │   │   │   │   │       │   ├── ptx
+        │   │   │   │   │       │   │   ├── instructions
+        │   │   │   │   │       │   │   │   ├── barrier_cluster.h
+        │   │   │   │   │       │   │   │   ├── cp_async_bulk_commit_group.h
+        │   │   │   │   │       │   │   │   ├── cp_async_bulk.h
+        │   │   │   │   │       │   │   │   ├── cp_async_bulk_tensor.h
+        │   │   │   │   │       │   │   │   ├── cp_async_bulk_wait_group.h
+        │   │   │   │   │       │   │   │   ├── cp_reduce_async_bulk.h
+        │   │   │   │   │       │   │   │   ├── cp_reduce_async_bulk_tensor.h
+        │   │   │   │   │       │   │   │   ├── fence.h
+        │   │   │   │   │       │   │   │   ├── getctarank.h
+        │   │   │   │   │       │   │   │   ├── get_sreg.h
+        │   │   │   │   │       │   │   │   ├── mbarrier_arrive.h
+        │   │   │   │   │       │   │   │   ├── mbarrier_init.h
+        │   │   │   │   │       │   │   │   ├── mbarrier_wait.h
+        │   │   │   │   │       │   │   │   ├── red_async.h
+        │   │   │   │   │       │   │   │   ├── st_async.h
+        │   │   │   │   │       │   │   │   ├── tensormap_cp_fenceproxy.h
+        │   │   │   │   │       │   │   │   └── tensormap_replace.h
+        │   │   │   │   │       │   │   ├── parallel_synchronization_and_communication_instructions_mbarrier.h
+        │   │   │   │   │       │   │   ├── ptx_dot_variants.h
+        │   │   │   │   │       │   │   └── ptx_helper_functions.h
+        │   │   │   │   │       │   ├── ptx.h
+        │   │   │   │   │       │   └── semaphore.h
+        │   │   │   │   │       ├── cwchar
+        │   │   │   │   │       ├── cwctype
+        │   │   │   │   │       ├── __debug
+        │   │   │   │   │       ├── deque
+        │   │   │   │   │       ├── __errc
+        │   │   │   │   │       ├── errno.h
+        │   │   │   │   │       ├── exception
+        │   │   │   │   │       ├── execution
+        │   │   │   │   │       ├── __expected
+        │   │   │   │   │       │   ├── bad_expected_access.h
+        │   │   │   │   │       │   ├── expected_base.h
+        │   │   │   │   │       │   ├── expected.h
+        │   │   │   │   │       │   ├── unexpected.h
+        │   │   │   │   │       │   └── unexpect.h
+        │   │   │   │   │       ├── expected
+        │   │   │   │   │       ├── experimental
+        │   │   │   │   │       │   ├── algorithm
+        │   │   │   │   │       │   ├── __config
+        │   │   │   │   │       │   ├── coroutine
+        │   │   │   │   │       │   ├── deque
+        │   │   │   │   │       │   ├── filesystem
+        │   │   │   │   │       │   ├── forward_list
+        │   │   │   │   │       │   ├── functional
+        │   │   │   │   │       │   ├── iterator
+        │   │   │   │   │       │   ├── list
+        │   │   │   │   │       │   ├── map
+        │   │   │   │   │       │   ├── __memory
+        │   │   │   │   │       │   ├── memory_resource
+        │   │   │   │   │       │   ├── propagate_const
+        │   │   │   │   │       │   ├── regex
+        │   │   │   │   │       │   ├── set
+        │   │   │   │   │       │   ├── simd
+        │   │   │   │   │       │   ├── string
+        │   │   │   │   │       │   ├── type_traits
+        │   │   │   │   │       │   ├── unordered_map
+        │   │   │   │   │       │   ├── unordered_set
+        │   │   │   │   │       │   ├── utility
+        │   │   │   │   │       │   └── vector
+        │   │   │   │   │       ├── ext
+        │   │   │   │   │       │   ├── __hash
+        │   │   │   │   │       │   ├── hash_map
+        │   │   │   │   │       │   └── hash_set
+        │   │   │   │   │       ├── fenv.h
+        │   │   │   │   │       ├── filesystem
+        │   │   │   │   │       ├── float.h
+        │   │   │   │   │       ├── forward_list
+        │   │   │   │   │       ├── fstream
+        │   │   │   │   │       ├── __functional
+        │   │   │   │   │       │   ├── binary_function.h
+        │   │   │   │   │       │   ├── binary_negate.h
+        │   │   │   │   │       │   ├── bind_back.h
+        │   │   │   │   │       │   ├── binder1st.h
+        │   │   │   │   │       │   ├── binder2nd.h
+        │   │   │   │   │       │   ├── bind_front.h
+        │   │   │   │   │       │   ├── bind.h
+        │   │   │   │   │       │   ├── compose.h
+        │   │   │   │   │       │   ├── default_searcher.h
+        │   │   │   │   │       │   ├── function.h
+        │   │   │   │   │       │   ├── hash.h
+        │   │   │   │   │       │   ├── identity.h
+        │   │   │   │   │       │   ├── invoke.h
+        │   │   │   │   │       │   ├── is_transparent.h
+        │   │   │   │   │       │   ├── mem_fn.h
+        │   │   │   │   │       │   ├── mem_fun_ref.h
+        │   │   │   │   │       │   ├── not_fn.h
+        │   │   │   │   │       │   ├── operations.h
+        │   │   │   │   │       │   ├── perfect_forward.h
+        │   │   │   │   │       │   ├── pointer_to_binary_function.h
+        │   │   │   │   │       │   ├── pointer_to_unary_function.h
+        │   │   │   │   │       │   ├── ranges_operations.h
+        │   │   │   │   │       │   ├── reference_wrapper.h
+        │   │   │   │   │       │   ├── unary_function.h
+        │   │   │   │   │       │   ├── unary_negate.h
+        │   │   │   │   │       │   ├── unwrap_ref.h
+        │   │   │   │   │       │   └── weak_result_type.h
+        │   │   │   │   │       ├── functional
+        │   │   │   │   │       ├── __functional_base
+        │   │   │   │   │       ├── future
+        │   │   │   │   │       ├── __fwd
+        │   │   │   │   │       │   ├── array.h
+        │   │   │   │   │       │   ├── get.h
+        │   │   │   │   │       │   ├── hash.h
+        │   │   │   │   │       │   ├── memory_resource.h
+        │   │   │   │   │       │   ├── pair.h
+        │   │   │   │   │       │   ├── span.h
+        │   │   │   │   │       │   ├── string.h
+        │   │   │   │   │       │   ├── string_view.h
+        │   │   │   │   │       │   ├── subrange.h
+        │   │   │   │   │       │   └── tuple.h
+        │   │   │   │   │       ├── __hash_table
+        │   │   │   │   │       ├── initializer_list
+        │   │   │   │   │       ├── inttypes.h
+        │   │   │   │   │       ├── iomanip
+        │   │   │   │   │       ├── ios
+        │   │   │   │   │       ├── iosfwd
+        │   │   │   │   │       ├── iostream
+        │   │   │   │   │       ├── istream
+        │   │   │   │   │       ├── __iterator
+        │   │   │   │   │       │   ├── access.h
+        │   │   │   │   │       │   ├── advance.h
+        │   │   │   │   │       │   ├── back_insert_iterator.h
+        │   │   │   │   │       │   ├── bounded_iter.h
+        │   │   │   │   │       │   ├── concepts.h
+        │   │   │   │   │       │   ├── data.h
+        │   │   │   │   │       │   ├── default_sentinel.h
+        │   │   │   │   │       │   ├── distance.h
+        │   │   │   │   │       │   ├── empty.h
+        │   │   │   │   │       │   ├── erase_if_container.h
+        │   │   │   │   │       │   ├── front_insert_iterator.h
+        │   │   │   │   │       │   ├── incrementable_traits.h
+        │   │   │   │   │       │   ├── indirectly_comparable.h
+        │   │   │   │   │       │   ├── insert_iterator.h
+        │   │   │   │   │       │   ├── istreambuf_iterator.h
+        │   │   │   │   │       │   ├── istream_iterator.h
+        │   │   │   │   │       │   ├── iterator.h
+        │   │   │   │   │       │   ├── iterator_traits.h
+        │   │   │   │   │       │   ├── iter_move.h
+        │   │   │   │   │       │   ├── iter_swap.h
+        │   │   │   │   │       │   ├── mergeable.h
+        │   │   │   │   │       │   ├── move_iterator.h
+        │   │   │   │   │       │   ├── move_sentinel.h
+        │   │   │   │   │       │   ├── next.h
+        │   │   │   │   │       │   ├── ostreambuf_iterator.h
+        │   │   │   │   │       │   ├── ostream_iterator.h
+        │   │   │   │   │       │   ├── permutable.h
+        │   │   │   │   │       │   ├── prev.h
+        │   │   │   │   │       │   ├── projected.h
+        │   │   │   │   │       │   ├── readable_traits.h
+        │   │   │   │   │       │   ├── reverse_access.h
+        │   │   │   │   │       │   ├── reverse_iterator.h
+        │   │   │   │   │       │   ├── size.h
+        │   │   │   │   │       │   ├── sortable.h
+        │   │   │   │   │       │   ├── unreachable_sentinel.h
+        │   │   │   │   │       │   └── wrap_iter.h
+        │   │   │   │   │       ├── iterator
+        │   │   │   │   │       ├── latch
+        │   │   │   │   │       ├── __libcpp_version
+        │   │   │   │   │       ├── limits
+        │   │   │   │   │       ├── limits.h
+        │   │   │   │   │       ├── list
+        │   │   │   │   │       ├── __locale
+        │   │   │   │   │       ├── locale
+        │   │   │   │   │       ├── locale.h
+        │   │   │   │   │       ├── map
+        │   │   │   │   │       ├── math.h
+        │   │   │   │   │       ├── __mdspan
+        │   │   │   │   │       │   ├── compressed_pair.h
+        │   │   │   │   │       │   ├── config.h
+        │   │   │   │   │       │   ├── default_accessor.h
+        │   │   │   │   │       │   ├── dynamic_extent.h
+        │   │   │   │   │       │   ├── extents.h
+        │   │   │   │   │       │   ├── full_extent_t.h
+        │   │   │   │   │       │   ├── layout_left.h
+        │   │   │   │   │       │   ├── layout_right.h
+        │   │   │   │   │       │   ├── layout_stride.h
+        │   │   │   │   │       │   ├── macros.h
+        │   │   │   │   │       │   ├── maybe_static_value.h
+        │   │   │   │   │       │   ├── mdspan.h
+        │   │   │   │   │       │   ├── no_unique_address.h
+        │   │   │   │   │       │   ├── standard_layout_static_array.h
+        │   │   │   │   │       │   ├── static_array.h
+        │   │   │   │   │       │   ├── submdspan.h
+        │   │   │   │   │       │   └── type_list.h
+        │   │   │   │   │       ├── mdspan
+        │   │   │   │   │       ├── __memory
+        │   │   │   │   │       │   ├── addressof.h
+        │   │   │   │   │       │   ├── construct_at.h
+        │   │   │   │   │       │   ├── pointer_traits.h
+        │   │   │   │   │       │   └── voidify.h
+        │   │   │   │   │       ├── memory
+        │   │   │   │   │       ├── module.modulemap
+        │   │   │   │   │       ├── mutex
+        │   │   │   │   │       ├── __mutex_base
+        │   │   │   │   │       ├── new
+        │   │   │   │   │       ├── __node_handle
+        │   │   │   │   │       ├── __nullptr
+        │   │   │   │   │       ├── numeric
+        │   │   │   │   │       ├── optional
+        │   │   │   │   │       ├── ostream
+        │   │   │   │   │       ├── __pragma_pop
+        │   │   │   │   │       ├── __pragma_push
+        │   │   │   │   │       ├── queue
+        │   │   │   │   │       ├── random
+        │   │   │   │   │       ├── __ranges
+        │   │   │   │   │       │   ├── access.h
+        │   │   │   │   │       │   ├── concepts.h
+        │   │   │   │   │       │   ├── dangling.h
+        │   │   │   │   │       │   ├── data.h
+        │   │   │   │   │       │   ├── empty.h
+        │   │   │   │   │       │   ├── enable_borrowed_range.h
+        │   │   │   │   │       │   ├── enable_view.h
+        │   │   │   │   │       │   ├── rbegin.h
+        │   │   │   │   │       │   ├── rend.h
+        │   │   │   │   │       │   ├── size.h
+        │   │   │   │   │       │   ├── subrange.h
+        │   │   │   │   │       │   ├── view_interface.h
+        │   │   │   │   │       │   └── views.h
+        │   │   │   │   │       ├── ranges
+        │   │   │   │   │       ├── ratio
+        │   │   │   │   │       ├── regex
+        │   │   │   │   │       ├── scoped_allocator
+        │   │   │   │   │       ├── semaphore
+        │   │   │   │   │       ├── set
+        │   │   │   │   │       ├── setjmp.h
+        │   │   │   │   │       ├── shared_mutex
+        │   │   │   │   │       ├── span
+        │   │   │   │   │       ├── __split_buffer
+        │   │   │   │   │       ├── __sso_allocator
+        │   │   │   │   │       ├── sstream
+        │   │   │   │   │       ├── stack
+        │   │   │   │   │       ├── stdbool.h
+        │   │   │   │   │       ├── stddef.h
+        │   │   │   │   │       ├── stdexcept
+        │   │   │   │   │       ├── stdint.h
+        │   │   │   │   │       ├── stdio.h
+        │   │   │   │   │       ├── stdlib.h
+        │   │   │   │   │       ├── __std_stream
+        │   │   │   │   │       ├── streambuf
+        │   │   │   │   │       ├── __string
+        │   │   │   │   │       ├── string
+        │   │   │   │   │       ├── string.h
+        │   │   │   │   │       ├── string_view
+        │   │   │   │   │       ├── strstream
+        │   │   │   │   │       ├── support
+        │   │   │   │   │       │   ├── android
+        │   │   │   │   │       │   │   └── locale_bionic.h
+        │   │   │   │   │       │   ├── atomic
+        │   │   │   │   │       │   │   ├── atomic_base.h
+        │   │   │   │   │       │   │   ├── atomic_c11.h
+        │   │   │   │   │       │   │   ├── atomic_cuda_derived.h
+        │   │   │   │   │       │   │   ├── atomic_cuda_generated.h
+        │   │   │   │   │       │   │   ├── atomic_cuda.h
+        │   │   │   │   │       │   │   ├── atomic_gcc.h
+        │   │   │   │   │       │   │   ├── atomic_msvc.h
+        │   │   │   │   │       │   │   ├── atomic_nvrtc.h
+        │   │   │   │   │       │   │   ├── atomic_scopes.h
+        │   │   │   │   │       │   │   └── cxx_atomic.h
+        │   │   │   │   │       │   ├── fuchsia
+        │   │   │   │   │       │   │   └── xlocale.h
+        │   │   │   │   │       │   ├── ibm
+        │   │   │   │   │       │   │   ├── limits.h
+        │   │   │   │   │       │   │   ├── locale_mgmt_aix.h
+        │   │   │   │   │       │   │   ├── support.h
+        │   │   │   │   │       │   │   └── xlocale.h
+        │   │   │   │   │       │   ├── musl
+        │   │   │   │   │       │   │   └── xlocale.h
+        │   │   │   │   │       │   ├── newlib
+        │   │   │   │   │       │   │   └── xlocale.h
+        │   │   │   │   │       │   ├── solaris
+        │   │   │   │   │       │   │   ├── floatingpoint.h
+        │   │   │   │   │       │   │   ├── wchar.h
+        │   │   │   │   │       │   │   └── xlocale.h
+        │   │   │   │   │       │   ├── win32
+        │   │   │   │   │       │   │   ├── limits_msvc_win32.h
+        │   │   │   │   │       │   │   └── locale_win32.h
+        │   │   │   │   │       │   └── xlocale
+        │   │   │   │   │       │       ├── __nop_locale_mgmt.h
+        │   │   │   │   │       │       ├── __posix_l_fallback.h
+        │   │   │   │   │       │       └── __strtonum_fallback.h
+        │   │   │   │   │       ├── system_error
+        │   │   │   │   │       ├── tgmath.h
+        │   │   │   │   │       ├── thread
+        │   │   │   │   │       ├── __threading_support
+        │   │   │   │   │       ├── __tree
+        │   │   │   │   │       ├── tuple
+        │   │   │   │   │       ├── __tuple_dir
+        │   │   │   │   │       │   ├── apply_cv.h
+        │   │   │   │   │       │   ├── make_tuple_types.h
+        │   │   │   │   │       │   ├── sfinae_helpers.h
+        │   │   │   │   │       │   ├── structured_bindings.h
+        │   │   │   │   │       │   ├── tuple_element.h
+        │   │   │   │   │       │   ├── tuple_indices.h
+        │   │   │   │   │       │   ├── tuple_like_ext.h
+        │   │   │   │   │       │   ├── tuple_like.h
+        │   │   │   │   │       │   ├── tuple_size.h
+        │   │   │   │   │       │   └── tuple_types.h
+        │   │   │   │   │       ├── typeindex
+        │   │   │   │   │       ├── typeinfo
+        │   │   │   │   │       ├── __type_traits
+        │   │   │   │   │       │   ├── add_const.h
+        │   │   │   │   │       │   ├── add_cv.h
+        │   │   │   │   │       │   ├── add_lvalue_reference.h
+        │   │   │   │   │       │   ├── add_pointer.h
+        │   │   │   │   │       │   ├── add_rvalue_reference.h
+        │   │   │   │   │       │   ├── add_volatile.h
+        │   │   │   │   │       │   ├── aligned_storage.h
+        │   │   │   │   │       │   ├── aligned_union.h
+        │   │   │   │   │       │   ├── alignment_of.h
+        │   │   │   │   │       │   ├── apply_cv.h
+        │   │   │   │   │       │   ├── can_extract_key.h
+        │   │   │   │   │       │   ├── common_reference.h
+        │   │   │   │   │       │   ├── common_type.h
+        │   │   │   │   │       │   ├── conditional.h
+        │   │   │   │   │       │   ├── conjunction.h
+        │   │   │   │   │       │   ├── copy_cv.h
+        │   │   │   │   │       │   ├── copy_cvref.h
+        │   │   │   │   │       │   ├── decay.h
+        │   │   │   │   │       │   ├── dependent_type.h
+        │   │   │   │   │       │   ├── disjunction.h
+        │   │   │   │   │       │   ├── enable_if.h
+        │   │   │   │   │       │   ├── extent.h
+        │   │   │   │   │       │   ├── has_unique_object_representation.h
+        │   │   │   │   │       │   ├── has_virtual_destructor.h
+        │   │   │   │   │       │   ├── integral_constant.h
+        │   │   │   │   │       │   ├── is_abstract.h
+        │   │   │   │   │       │   ├── is_aggregate.h
+        │   │   │   │   │       │   ├── is_allocator.h
+        │   │   │   │   │       │   ├── is_arithmetic.h
+        │   │   │   │   │       │   ├── is_array.h
+        │   │   │   │   │       │   ├── is_assignable.h
+        │   │   │   │   │       │   ├── is_base_of.h
+        │   │   │   │   │       │   ├── is_bounded_array.h
+        │   │   │   │   │       │   ├── is_callable.h
+        │   │   │   │   │       │   ├── is_char_like_type.h
+        │   │   │   │   │       │   ├── is_class.h
+        │   │   │   │   │       │   ├── is_compound.h
+        │   │   │   │   │       │   ├── is_constant_evaluated.h
+        │   │   │   │   │       │   ├── is_const.h
+        │   │   │   │   │       │   ├── is_constructible.h
+        │   │   │   │   │       │   ├── is_convertible.h
+        │   │   │   │   │       │   ├── is_copy_assignable.h
+        │   │   │   │   │       │   ├── is_copy_constructible.h
+        │   │   │   │   │       │   ├── is_core_convertible.h
+        │   │   │   │   │       │   ├── is_default_constructible.h
+        │   │   │   │   │       │   ├── is_destructible.h
+        │   │   │   │   │       │   ├── is_empty.h
+        │   │   │   │   │       │   ├── is_enum.h
+        │   │   │   │   │       │   ├── is_final.h
+        │   │   │   │   │       │   ├── is_floating_point.h
+        │   │   │   │   │       │   ├── is_function.h
+        │   │   │   │   │       │   ├── is_fundamental.h
+        │   │   │   │   │       │   ├── is_implicitly_default_constructible.h
+        │   │   │   │   │       │   ├── is_integral.h
+        │   │   │   │   │       │   ├── is_literal_type.h
+        │   │   │   │   │       │   ├── is_member_function_pointer.h
+        │   │   │   │   │       │   ├── is_member_object_pointer.h
+        │   │   │   │   │       │   ├── is_member_pointer.h
+        │   │   │   │   │       │   ├── is_move_assignable.h
+        │   │   │   │   │       │   ├── is_move_constructible.h
+        │   │   │   │   │       │   ├── is_nothrow_assignable.h
+        │   │   │   │   │       │   ├── is_nothrow_constructible.h
+        │   │   │   │   │       │   ├── is_nothrow_convertible.h
+        │   │   │   │   │       │   ├── is_nothrow_copy_assignable.h
+        │   │   │   │   │       │   ├── is_nothrow_copy_constructible.h
+        │   │   │   │   │       │   ├── is_nothrow_default_constructible.h
+        │   │   │   │   │       │   ├── is_nothrow_destructible.h
+        │   │   │   │   │       │   ├── is_nothrow_move_assignable.h
+        │   │   │   │   │       │   ├── is_nothrow_move_constructible.h
+        │   │   │   │   │       │   ├── is_null_pointer.h
+        │   │   │   │   │       │   ├── is_object.h
+        │   │   │   │   │       │   ├── is_pod.h
+        │   │   │   │   │       │   ├── is_pointer.h
+        │   │   │   │   │       │   ├── is_polymorphic.h
+        │   │   │   │   │       │   ├── is_primary_template.h
+        │   │   │   │   │       │   ├── is_referenceable.h
+        │   │   │   │   │       │   ├── is_reference.h
+        │   │   │   │   │       │   ├── is_reference_wrapper.h
+        │   │   │   │   │       │   ├── is_same.h
+        │   │   │   │   │       │   ├── is_scalar.h
+        │   │   │   │   │       │   ├── is_scoped_enum.h
+        │   │   │   │   │       │   ├── is_signed.h
+        │   │   │   │   │       │   ├── is_signed_integer.h
+        │   │   │   │   │       │   ├── is_standard_layout.h
+        │   │   │   │   │       │   ├── is_swappable.h
+        │   │   │   │   │       │   ├── is_trivial.h
+        │   │   │   │   │       │   ├── is_trivially_assignable.h
+        │   │   │   │   │       │   ├── is_trivially_constructible.h
+        │   │   │   │   │       │   ├── is_trivially_copyable.h
+        │   │   │   │   │       │   ├── is_trivially_copy_assignable.h
+        │   │   │   │   │       │   ├── is_trivially_copy_constructible.h
+        │   │   │   │   │       │   ├── is_trivially_default_constructible.h
+        │   │   │   │   │       │   ├── is_trivially_destructible.h
+        │   │   │   │   │       │   ├── is_trivially_move_assignable.h
+        │   │   │   │   │       │   ├── is_trivially_move_constructible.h
+        │   │   │   │   │       │   ├── is_unbounded_array.h
+        │   │   │   │   │       │   ├── is_union.h
+        │   │   │   │   │       │   ├── is_unsigned.h
+        │   │   │   │   │       │   ├── is_unsigned_integer.h
+        │   │   │   │   │       │   ├── is_valid_expansion.h
+        │   │   │   │   │       │   ├── is_void.h
+        │   │   │   │   │       │   ├── is_volatile.h
+        │   │   │   │   │       │   ├── lazy.h
+        │   │   │   │   │       │   ├── make_32_64_or_128_bit.h
+        │   │   │   │   │       │   ├── make_const_lvalue_ref.h
+        │   │   │   │   │       │   ├── make_signed.h
+        │   │   │   │   │       │   ├── make_unsigned.h
+        │   │   │   │   │       │   ├── maybe_const.h
+        │   │   │   │   │       │   ├── nat.h
+        │   │   │   │   │       │   ├── negation.h
+        │   │   │   │   │       │   ├── promote.h
+        │   │   │   │   │       │   ├── rank.h
+        │   │   │   │   │       │   ├── remove_all_extents.h
+        │   │   │   │   │       │   ├── remove_const.h
+        │   │   │   │   │       │   ├── remove_const_ref.h
+        │   │   │   │   │       │   ├── remove_cv.h
+        │   │   │   │   │       │   ├── remove_cvref.h
+        │   │   │   │   │       │   ├── remove_extent.h
+        │   │   │   │   │       │   ├── remove_pointer.h
+        │   │   │   │   │       │   ├── remove_reference.h
+        │   │   │   │   │       │   ├── remove_volatile.h
+        │   │   │   │   │       │   ├── result_of.h
+        │   │   │   │   │       │   ├── type_identity.h
+        │   │   │   │   │       │   ├── type_list.h
+        │   │   │   │   │       │   ├── underlying_type.h
+        │   │   │   │   │       │   └── void_t.h
+        │   │   │   │   │       ├── type_traits
+        │   │   │   │   │       ├── __undef_macros
+        │   │   │   │   │       ├── unordered_map
+        │   │   │   │   │       ├── unordered_set
+        │   │   │   │   │       ├── __utility
+        │   │   │   │   │       │   ├── as_const.h
+        │   │   │   │   │       │   ├── auto_cast.h
+        │   │   │   │   │       │   ├── cmp.h
+        │   │   │   │   │       │   ├── convert_to_integral.h
+        │   │   │   │   │       │   ├── declval.h
+        │   │   │   │   │       │   ├── exception_guard.h
+        │   │   │   │   │       │   ├── exchange.h
+        │   │   │   │   │       │   ├── forward.h
+        │   │   │   │   │       │   ├── forward_like.h
+        │   │   │   │   │       │   ├── in_place.h
+        │   │   │   │   │       │   ├── integer_sequence.h
+        │   │   │   │   │       │   ├── move.h
+        │   │   │   │   │       │   ├── pair.h
+        │   │   │   │   │       │   ├── piecewise_construct.h
+        │   │   │   │   │       │   ├── priority_tag.h
+        │   │   │   │   │       │   ├── rel_ops.h
+        │   │   │   │   │       │   ├── swap.h
+        │   │   │   │   │       │   ├── to_underlying.h
+        │   │   │   │   │       │   └── unreachable.h
+        │   │   │   │   │       ├── utility
+        │   │   │   │   │       ├── valarray
+        │   │   │   │   │       ├── __variant
+        │   │   │   │   │       │   └── monostate.h
+        │   │   │   │   │       ├── variant
+        │   │   │   │   │       ├── vector
+        │   │   │   │   │       ├── __verbose_abort
+        │   │   │   │   │       ├── version
+        │   │   │   │   │       ├── wchar.h
+        │   │   │   │   │       └── wctype.h
+        │   │   │   │   ├── __pragma_pop
+        │   │   │   │   └── __pragma_push
+        │   │   │   ├── expected
+        │   │   │   ├── functional
+        │   │   │   ├── initializer_list
+        │   │   │   ├── iterator
+        │   │   │   ├── latch
+        │   │   │   ├── limits
+        │   │   │   ├── mdspan
+        │   │   │   ├── optional
+        │   │   │   ├── ranges
+        │   │   │   ├── ratio
+        │   │   │   ├── semaphore
+        │   │   │   ├── span
+        │   │   │   ├── tuple
+        │   │   │   ├── type_traits
+        │   │   │   ├── utility
+        │   │   │   ├── variant
+        │   │   │   └── version
+        │   │   ├── stream_ref
+        │   │   └── version
+        │   ├── cuda_awbarrier.h
+        │   ├── cuda_awbarrier_helpers.h
+        │   ├── cuda_awbarrier_primitives.h
+        │   ├── cuda_bf16.h
+        │   ├── cuda_bf16.hpp
+        │   ├── cuda_device_runtime_api.h
+        │   ├── cudaEGL.h
+        │   ├── cuda_egl_interop.h
+        │   ├── cudaEGLTypedefs.h
+        │   ├── cuda_fp16.h
+        │   ├── cuda_fp16.hpp
+        │   ├── cuda_fp8.h
+        │   ├── cuda_fp8.hpp
+        │   ├── cudaGL.h
+        │   ├── cuda_gl_interop.h
+        │   ├── cudaGLTypedefs.h
+        │   ├── cuda.h
+        │   ├── cudalibxt.h
+        │   ├── cuda_occupancy.h
+        │   ├── cuda_pipeline.h
+        │   ├── cuda_pipeline_helpers.h
+        │   ├── cuda_pipeline_primitives.h
+        │   ├── cuda_profiler_api.h
+        │   ├── cudaProfiler.h
+        │   ├── cudaProfilerTypedefs.h
+        │   ├── cudart_platform.h
+        │   ├── cuda_runtime_api.h
+        │   ├── cuda_runtime.h
+        │   ├── cuda_stdint.h
+        │   ├── cuda_surface_types.h
+        │   ├── cuda_texture_types.h
+        │   ├── cudaTypedefs.h
+        │   ├── cudaVDPAU.h
+        │   ├── cuda_vdpau_interop.h
+        │   ├── cudaVDPAUTypedefs.h
+        │   ├── cufft.h
+        │   ├── cufftw.h
+        │   ├── cufftXt.h
+        │   ├── cufile.h
+        │   ├── cupti_activity_deprecated.h
+        │   ├── cupti_activity.h
+        │   ├── cupti_callbacks.h
+        │   ├── cupti_checkpoint.h
+        │   ├── cupti_common.h
+        │   ├── cupti_driver_cbid.h
+        │   ├── cupti_events.h
+        │   ├── cupti.h
+        │   ├── cupti_metrics.h
+        │   ├── cupti_nvtx_cbid.h
+        │   ├── cupti_pcsampling.h
+        │   ├── cupti_pcsampling_util.h
+        │   ├── cupti_profiler_target.h
+        │   ├── cupti_result.h
+        │   ├── cupti_runtime_cbid.h
+        │   ├── cupti_sass_metrics.h
+        │   ├── cupti_target.h
+        │   ├── cupti_version.h
+        │   ├── curand_discrete2.h
+        │   ├── curand_discrete.h
+        │   ├── curand_globals.h
+        │   ├── curand.h
+        │   ├── curand_kernel.h
+        │   ├── curand_lognormal.h
+        │   ├── curand_mrg32k3a.h
+        │   ├── curand_mtgp32dc_p_11213.h
+        │   ├── curand_mtgp32.h
+        │   ├── curand_mtgp32_host.h
+        │   ├── curand_mtgp32_kernel.h
+        │   ├── curand_normal.h
+        │   ├── curand_normal_static.h
+        │   ├── curand_philox4x32_x.h
+        │   ├── curand_poisson.h
+        │   ├── curand_precalc.h
+        │   ├── curand_uniform.h
+        │   ├── cusolver_common.h
+        │   ├── cusolverDn.h
+        │   ├── cusolverMg.h
+        │   ├── cusolverRf.h
+        │   ├── cusolverSp.h
+        │   ├── cusolverSp_LOWLEVEL_PREVIEW.h
+        │   ├── cusparse.h
+        │   ├── cusparse_v2.h
+        │   ├── device_atomic_functions.h
+        │   ├── device_atomic_functions.hpp
+        │   ├── device_double_functions.h
+        │   ├── device_functions.h
+        │   ├── device_launch_parameters.h
+        │   ├── device_types.h
+        │   ├── driver_functions.h
+        │   ├── driver_types.h
+        │   ├── fatbinary_section.h
+        │   ├── generated_cuda_gl_interop_meta.h
+        │   ├── generated_cudaGL_meta.h
+        │   ├── generated_cuda_meta.h
+        │   ├── generated_cudart_removed_meta.h
+        │   ├── generated_cuda_runtime_api_meta.h
+        │   ├── generated_cuda_vdpau_interop_meta.h
+        │   ├── generated_cudaVDPAU_meta.h
+        │   ├── generated_nvtx_meta.h
+        │   ├── host_config.h
+        │   ├── host_defines.h
+        │   ├── library_types.h
+        │   ├── math_constants.h
+        │   ├── math_functions.h
+        │   ├── mma.h
+        │   ├── nppcore.h
+        │   ├── nppdefs.h
+        │   ├── npp.h
+        │   ├── nppi_arithmetic_and_logical_operations.h
+        │   ├── nppi_color_conversion.h
+        │   ├── nppi_data_exchange_and_initialization.h
+        │   ├── nppi_filtering_functions.h
+        │   ├── nppi_geometry_transforms.h
+        │   ├── nppi.h
+        │   ├── nppi_linear_transforms.h
+        │   ├── nppi_morphological_operations.h
+        │   ├── nppi_statistics_functions.h
+        │   ├── nppi_support_functions.h
+        │   ├── nppi_threshold_and_compare_operations.h
+        │   ├── npps_arithmetic_and_logical_operations.h
+        │   ├── npps_conversion_functions.h
+        │   ├── npps_filtering_functions.h
+        │   ├── npps.h
+        │   ├── npps_initialization.h
+        │   ├── npps_statistics_functions.h
+        │   ├── npps_support_functions.h
+        │   ├── nv
+        │   │   ├── detail
+        │   │   │   ├── __preprocessor
+        │   │   │   └── __target_macros
+        │   │   └── target
+        │   ├── nvblas.h
+        │   ├── nv_decode.h
+        │   ├── nvFatbin.h
+        │   ├── nvfunctional
+        │   ├── nvJitLink.h
+        │   ├── nvjpeg.h
+        │   ├── nvml.h
+        │   ├── nvperf_common.h
+        │   ├── nvperf_cuda_host.h
+        │   ├── nvperf_host.h
+        │   ├── nvperf_target.h
+        │   ├── nvPTXCompiler.h
+        │   ├── nvrtc.h
+        │   ├── nvToolsExtCuda.h
+        │   ├── nvToolsExtCudaRt.h
+        │   ├── nvToolsExt.h
+        │   ├── nvToolsExtOpenCL.h
+        │   ├── nvToolsExtSync.h
+        │   ├── nvtx3
+        │   │   ├── nvToolsExtCuda.h
+        │   │   ├── nvToolsExtCudaRt.h
+        │   │   ├── nvToolsExt.h
+        │   │   ├── nvToolsExtOpenCL.h
+        │   │   ├── nvToolsExtSync.h
+        │   │   └── nvtxDetail
+        │   │       ├── nvtxImplCore.h
+        │   │       ├── nvtxImplCudaRt_v3.h
+        │   │       ├── nvtxImplCuda_v3.h
+        │   │       ├── nvtxImpl.h
+        │   │       ├── nvtxImplOpenCL_v3.h
+        │   │       ├── nvtxImplSync_v3.h
+        │   │       ├── nvtxInitDecls.h
+        │   │       ├── nvtxInitDefs.h
+        │   │       ├── nvtxInit.h
+        │   │       ├── nvtxLinkOnce.h
+        │   │       └── nvtxTypes.h
+        │   ├── Openacc
+        │   │   └── cupti_openacc.h
+        │   ├── Openmp
+        │   │   ├── cupti_openmp.h
+        │   │   └── omp-tools.h
+        │   ├── sm_20_atomic_functions.h
+        │   ├── sm_20_atomic_functions.hpp
+        │   ├── sm_20_intrinsics.h
+        │   ├── sm_20_intrinsics.hpp
+        │   ├── sm_30_intrinsics.h
+        │   ├── sm_30_intrinsics.hpp
+        │   ├── sm_32_atomic_functions.h
+        │   ├── sm_32_atomic_functions.hpp
+        │   ├── sm_32_intrinsics.h
+        │   ├── sm_32_intrinsics.hpp
+        │   ├── sm_35_atomic_functions.h
+        │   ├── sm_35_intrinsics.h
+        │   ├── sm_60_atomic_functions.h
+        │   ├── sm_60_atomic_functions.hpp
+        │   ├── sm_61_intrinsics.h
+        │   ├── sm_61_intrinsics.hpp
+        │   ├── surface_functions.h
+        │   ├── surface_indirect_functions.h
+        │   ├── surface_types.h
+        │   ├── texture_fetch_functions.h
+        │   ├── texture_indirect_functions.h
+        │   ├── texture_types.h
+        │   ├── thrust
+        │   │   ├── addressof.h
+        │   │   ├── adjacent_difference.h
+        │   │   ├── advance.h
+        │   │   ├── allocate_unique.h
+        │   │   ├── async
+        │   │   │   ├── copy.h
+        │   │   │   ├── for_each.h
+        │   │   │   ├── reduce.h
+        │   │   │   ├── scan.h
+        │   │   │   ├── sort.h
+        │   │   │   └── transform.h
+        │   │   ├── binary_search.h
+        │   │   ├── cmake
+        │   │   ├── complex.h
+        │   │   ├── copy.h
+        │   │   ├── count.h
+        │   │   ├── detail
+        │   │   │   ├── adjacent_difference.inl
+        │   │   │   ├── advance.inl
+        │   │   │   ├── algorithm_wrapper.h
+        │   │   │   ├── alignment.h
+        │   │   │   ├── allocator
+        │   │   │   │   ├── allocator_traits.h
+        │   │   │   │   ├── allocator_traits.inl
+        │   │   │   │   ├── copy_construct_range.h
+        │   │   │   │   ├── copy_construct_range.inl
+        │   │   │   │   ├── default_construct_range.h
+        │   │   │   │   ├── default_construct_range.inl
+        │   │   │   │   ├── destroy_range.h
+        │   │   │   │   ├── destroy_range.inl
+        │   │   │   │   ├── fill_construct_range.h
+        │   │   │   │   ├── fill_construct_range.inl
+        │   │   │   │   ├── malloc_allocator.h
+        │   │   │   │   ├── malloc_allocator.inl
+        │   │   │   │   ├── no_throw_allocator.h
+        │   │   │   │   ├── tagged_allocator.h
+        │   │   │   │   ├── tagged_allocator.inl
+        │   │   │   │   ├── temporary_allocator.h
+        │   │   │   │   └── temporary_allocator.inl
+        │   │   │   ├── allocator_aware_execution_policy.h
+        │   │   │   ├── binary_search.inl
+        │   │   │   ├── caching_allocator.h
+        │   │   │   ├── complex
+        │   │   │   │   ├── arithmetic.h
+        │   │   │   │   ├── c99math.h
+        │   │   │   │   ├── catrigf.h
+        │   │   │   │   ├── catrig.h
+        │   │   │   │   ├── ccoshf.h
+        │   │   │   │   ├── ccosh.h
+        │   │   │   │   ├── cexpf.h
+        │   │   │   │   ├── cexp.h
+        │   │   │   │   ├── clogf.h
+        │   │   │   │   ├── clog.h
+        │   │   │   │   ├── complex.inl
+        │   │   │   │   ├── cpow.h
+        │   │   │   │   ├── cproj.h
+        │   │   │   │   ├── csinhf.h
+        │   │   │   │   ├── csinh.h
+        │   │   │   │   ├── csqrtf.h
+        │   │   │   │   ├── csqrt.h
+        │   │   │   │   ├── ctanhf.h
+        │   │   │   │   ├── ctanh.h
+        │   │   │   │   ├── math_private.h
+        │   │   │   │   └── stream.h
+        │   │   │   ├── config
+        │   │   │   │   ├── compiler_fence.h
+        │   │   │   │   ├── compiler.h
+        │   │   │   │   ├── config.h
+        │   │   │   │   ├── cpp_compatibility.h
+        │   │   │   │   ├── cpp_dialect.h
+        │   │   │   │   ├── debug.h
+        │   │   │   │   ├── deprecated.h
+        │   │   │   │   ├── device_system.h
+        │   │   │   │   ├── global_workarounds.h
+        │   │   │   │   ├── host_system.h
+        │   │   │   │   ├── memory_resource.h
+        │   │   │   │   ├── namespace.h
+        │   │   │   │   └── simple_defines.h
+        │   │   │   ├── config.h
+        │   │   │   ├── contiguous_storage.h
+        │   │   │   ├── contiguous_storage.inl
+        │   │   │   ├── copy.h
+        │   │   │   ├── copy_if.h
+        │   │   │   ├── copy_if.inl
+        │   │   │   ├── copy.inl
+        │   │   │   ├── count.h
+        │   │   │   ├── count.inl
+        │   │   │   ├── cpp11_required.h
+        │   │   │   ├── cpp14_required.h
+        │   │   │   ├── cstdint.h
+        │   │   │   ├── dependencies_aware_execution_policy.h
+        │   │   │   ├── device_delete.inl
+        │   │   │   ├── device_free.inl
+        │   │   │   ├── device_malloc.inl
+        │   │   │   ├── device_new.inl
+        │   │   │   ├── device_ptr.inl
+        │   │   │   ├── distance.inl
+        │   │   │   ├── equal.inl
+        │   │   │   ├── event_error.h
+        │   │   │   ├── execute_with_allocator_fwd.h
+        │   │   │   ├── execute_with_allocator.h
+        │   │   │   ├── execute_with_dependencies.h
+        │   │   │   ├── execution_policy.h
+        │   │   │   ├── extrema.inl
+        │   │   │   ├── fill.inl
+        │   │   │   ├── find.inl
+        │   │   │   ├── for_each.inl
+        │   │   │   ├── functional
+        │   │   │   │   ├── actor.h
+        │   │   │   │   ├── actor.inl
+        │   │   │   │   ├── argument.h
+        │   │   │   │   ├── composite.h
+        │   │   │   │   ├── operators
+        │   │   │   │   │   ├── arithmetic_operators.h
+        │   │   │   │   │   ├── assignment_operator.h
+        │   │   │   │   │   ├── bitwise_operators.h
+        │   │   │   │   │   ├── compound_assignment_operators.h
+        │   │   │   │   │   ├── logical_operators.h
+        │   │   │   │   │   ├── operator_adaptors.h
+        │   │   │   │   │   └── relational_operators.h
+        │   │   │   │   ├── operators.h
+        │   │   │   │   ├── placeholder.h
+        │   │   │   │   └── value.h
+        │   │   │   ├── functional.inl
+        │   │   │   ├── function.h
+        │   │   │   ├── gather.inl
+        │   │   │   ├── generate.inl
+        │   │   │   ├── get_iterator_value.h
+        │   │   │   ├── inner_product.inl
+        │   │   │   ├── integer_math.h
+        │   │   │   ├── integer_traits.h
+        │   │   │   ├── internal_functional.h
+        │   │   │   ├── logical.inl
+        │   │   │   ├── malloc_and_free.h
+        │   │   │   ├── memory_algorithms.h
+        │   │   │   ├── memory_wrapper.h
+        │   │   │   ├── merge.inl
+        │   │   │   ├── minmax.h
+        │   │   │   ├── mismatch.inl
+        │   │   │   ├── modern_gcc_required.h
+        │   │   │   ├── mpl
+        │   │   │   │   └── math.h
+        │   │   │   ├── numeric_traits.h
+        │   │   │   ├── numeric_wrapper.h
+        │   │   │   ├── overlapped_copy.h
+        │   │   │   ├── partition.inl
+        │   │   │   ├── pointer.h
+        │   │   │   ├── pointer.inl
+        │   │   │   ├── preprocessor.h
+        │   │   │   ├── range
+        │   │   │   │   ├── head_flags.h
+        │   │   │   │   └── tail_flags.h
+        │   │   │   ├── raw_pointer_cast.h
+        │   │   │   ├── raw_reference_cast.h
+        │   │   │   ├── reduce.inl
+        │   │   │   ├── reference_forward_declaration.h
+        │   │   │   ├── reference.h
+        │   │   │   ├── remove.inl
+        │   │   │   ├── replace.inl
+        │   │   │   ├── reverse.inl
+        │   │   │   ├── scan.inl
+        │   │   │   ├── scatter.inl
+        │   │   │   ├── select_system.h
+        │   │   │   ├── seq.h
+        │   │   │   ├── sequence.inl
+        │   │   │   ├── set_operations.inl
+        │   │   │   ├── shuffle.inl
+        │   │   │   ├── sort.inl
+        │   │   │   ├── static_assert.h
+        │   │   │   ├── static_map.h
+        │   │   │   ├── swap.h
+        │   │   │   ├── swap.inl
+        │   │   │   ├── swap_ranges.inl
+        │   │   │   ├── tabulate.inl
+        │   │   │   ├── temporary_array.h
+        │   │   │   ├── temporary_array.inl
+        │   │   │   ├── temporary_buffer.h
+        │   │   │   ├── transform.inl
+        │   │   │   ├── transform_reduce.inl
+        │   │   │   ├── transform_scan.inl
+        │   │   │   ├── trivial_sequence.h
+        │   │   │   ├── tuple_algorithms.h
+        │   │   │   ├── tuple_meta_transform.h
+        │   │   │   ├── tuple_transform.h
+        │   │   │   ├── type_deduction.h
+        │   │   │   ├── type_traits
+        │   │   │   │   ├── function_traits.h
+        │   │   │   │   ├── has_member_function.h
+        │   │   │   │   ├── has_nested_type.h
+        │   │   │   │   ├── has_trivial_assign.h
+        │   │   │   │   ├── is_call_possible.h
+        │   │   │   │   ├── is_metafunction_defined.h
+        │   │   │   │   ├── iterator
+        │   │   │   │   │   ├── is_discard_iterator.h
+        │   │   │   │   │   └── is_output_iterator.h
+        │   │   │   │   ├── minimum_type.h
+        │   │   │   │   ├── pointer_traits.h
+        │   │   │   │   └── result_of_adaptable_function.h
+        │   │   │   ├── type_traits.h
+        │   │   │   ├── uninitialized_copy.inl
+        │   │   │   ├── uninitialized_fill.inl
+        │   │   │   ├── unique.inl
+        │   │   │   ├── use_default.h
+        │   │   │   ├── util
+        │   │   │   │   └── align.h
+        │   │   │   ├── vector_base.h
+        │   │   │   └── vector_base.inl
+        │   │   ├── device_allocator.h
+        │   │   ├── device_delete.h
+        │   │   ├── device_free.h
+        │   │   ├── device_make_unique.h
+        │   │   ├── device_malloc_allocator.h
+        │   │   ├── device_malloc.h
+        │   │   ├── device_new_allocator.h
+        │   │   ├── device_new.h
+        │   │   ├── device_ptr.h
+        │   │   ├── device_reference.h
+        │   │   ├── device_vector.h
+        │   │   ├── distance.h
+        │   │   ├── equal.h
+        │   │   ├── event.h
+        │   │   ├── execution_policy.h
+        │   │   ├── extrema.h
+        │   │   ├── fill.h
+        │   │   ├── find.h
+        │   │   ├── for_each.h
+        │   │   ├── functional.h
+        │   │   ├── future.h
+        │   │   ├── gather.h
+        │   │   ├── generate.h
+        │   │   ├── host_vector.h
+        │   │   ├── inner_product.h
+        │   │   ├── iterator
+        │   │   │   ├── constant_iterator.h
+        │   │   │   ├── counting_iterator.h
+        │   │   │   ├── detail
+        │   │   │   │   ├── any_assign.h
+        │   │   │   │   ├── any_system_tag.h
+        │   │   │   │   ├── constant_iterator_base.h
+        │   │   │   │   ├── counting_iterator.inl
+        │   │   │   │   ├── device_system_tag.h
+        │   │   │   │   ├── discard_iterator_base.h
+        │   │   │   │   ├── distance_from_result.h
+        │   │   │   │   ├── host_system_tag.h
+        │   │   │   │   ├── is_iterator_category.h
+        │   │   │   │   ├── iterator_adaptor_base.h
+        │   │   │   │   ├── iterator_category_to_system.h
+        │   │   │   │   ├── iterator_category_to_traversal.h
+        │   │   │   │   ├── iterator_category_with_system_and_traversal.h
+        │   │   │   │   ├── iterator_facade_category.h
+        │   │   │   │   ├── iterator_traits.inl
+        │   │   │   │   ├── iterator_traversal_tags.h
+        │   │   │   │   ├── join_iterator.h
+        │   │   │   │   ├── minimum_category.h
+        │   │   │   │   ├── minimum_system.h
+        │   │   │   │   ├── normal_iterator.h
+        │   │   │   │   ├── permutation_iterator_base.h
+        │   │   │   │   ├── retag.h
+        │   │   │   │   ├── reverse_iterator_base.h
+        │   │   │   │   ├── reverse_iterator.inl
+        │   │   │   │   ├── tagged_iterator.h
+        │   │   │   │   ├── transform_input_output_iterator.inl
+        │   │   │   │   ├── transform_iterator.inl
+        │   │   │   │   ├── transform_output_iterator.inl
+        │   │   │   │   ├── tuple_of_iterator_references.h
+        │   │   │   │   ├── universal_categories.h
+        │   │   │   │   ├── zip_iterator_base.h
+        │   │   │   │   └── zip_iterator.inl
+        │   │   │   ├── discard_iterator.h
+        │   │   │   ├── iterator_adaptor.h
+        │   │   │   ├── iterator_categories.h
+        │   │   │   ├── iterator_facade.h
+        │   │   │   ├── iterator_traits.h
+        │   │   │   ├── permutation_iterator.h
+        │   │   │   ├── retag.h
+        │   │   │   ├── reverse_iterator.h
+        │   │   │   ├── transform_input_output_iterator.h
+        │   │   │   ├── transform_iterator.h
+        │   │   │   ├── transform_output_iterator.h
+        │   │   │   └── zip_iterator.h
+        │   │   ├── limits.h
+        │   │   ├── logical.h
+        │   │   ├── memory.h
+        │   │   ├── merge.h
+        │   │   ├── mismatch.h
+        │   │   ├── mr
+        │   │   │   ├── allocator.h
+        │   │   │   ├── device_memory_resource.h
+        │   │   │   ├── disjoint_pool.h
+        │   │   │   ├── disjoint_sync_pool.h
+        │   │   │   ├── disjoint_tls_pool.h
+        │   │   │   ├── fancy_pointer_resource.h
+        │   │   │   ├── host_memory_resource.h
+        │   │   │   ├── memory_resource.h
+        │   │   │   ├── new.h
+        │   │   │   ├── polymorphic_adaptor.h
+        │   │   │   ├── pool.h
+        │   │   │   ├── pool_options.h
+        │   │   │   ├── sync_pool.h
+        │   │   │   ├── tls_pool.h
+        │   │   │   ├── universal_memory_resource.h
+        │   │   │   └── validator.h
+        │   │   ├── optional.h
+        │   │   ├── pair.h
+        │   │   ├── partition.h
+        │   │   ├── per_device_resource.h
+        │   │   ├── random
+        │   │   │   ├── detail
+        │   │   │   │   ├── discard_block_engine.inl
+        │   │   │   │   ├── linear_congruential_engine_discard.h
+        │   │   │   │   ├── linear_congruential_engine.inl
+        │   │   │   │   ├── linear_feedback_shift_engine.inl
+        │   │   │   │   ├── linear_feedback_shift_engine_wordmask.h
+        │   │   │   │   ├── mod.h
+        │   │   │   │   ├── normal_distribution_base.h
+        │   │   │   │   ├── normal_distribution.inl
+        │   │   │   │   ├── random_core_access.h
+        │   │   │   │   ├── subtract_with_carry_engine.inl
+        │   │   │   │   ├── uniform_int_distribution.inl
+        │   │   │   │   ├── uniform_real_distribution.inl
+        │   │   │   │   ├── xor_combine_engine.inl
+        │   │   │   │   └── xor_combine_engine_max.h
+        │   │   │   ├── discard_block_engine.h
+        │   │   │   ├── linear_congruential_engine.h
+        │   │   │   ├── linear_feedback_shift_engine.h
+        │   │   │   ├── normal_distribution.h
+        │   │   │   ├── subtract_with_carry_engine.h
+        │   │   │   ├── uniform_int_distribution.h
+        │   │   │   ├── uniform_real_distribution.h
+        │   │   │   └── xor_combine_engine.h
+        │   │   ├── random.h
+        │   │   ├── reduce.h
+        │   │   ├── remove.h
+        │   │   ├── replace.h
+        │   │   ├── reverse.h
+        │   │   ├── scan.h
+        │   │   ├── scatter.h
+        │   │   ├── sequence.h
+        │   │   ├── set_operations.h
+        │   │   ├── shuffle.h
+        │   │   ├── sort.h
+        │   │   ├── swap.h
+        │   │   ├── system
+        │   │   │   ├── cpp
+        │   │   │   │   ├── detail
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── assign_value.h
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── execution_policy.h
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── get_value.h
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── iter_swap.h
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── malloc_and_free.h
+        │   │   │   │   │   ├── memory.inl
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── par.h
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   ├── unique.h
+        │   │   │   │   │   └── vector.inl
+        │   │   │   │   ├── execution_policy.h
+        │   │   │   │   ├── memory.h
+        │   │   │   │   ├── memory_resource.h
+        │   │   │   │   ├── pointer.h
+        │   │   │   │   └── vector.h
+        │   │   │   ├── cuda
+        │   │   │   │   ├── config.h
+        │   │   │   │   ├── detail
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── assign_value.h
+        │   │   │   │   │   ├── async
+        │   │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   │   ├── customization.h
+        │   │   │   │   │   │   ├── exclusive_scan.h
+        │   │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   │   ├── inclusive_scan.h
+        │   │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   │   └── transform.h
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── cdp_dispatch.h
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── core
+        │   │   │   │   │   │   ├── agent_launcher.h
+        │   │   │   │   │   │   ├── alignment.h
+        │   │   │   │   │   │   ├── triple_chevron_launch.h
+        │   │   │   │   │   │   └── util.h
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── cross_system.h
+        │   │   │   │   │   ├── dispatch.h
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── error.inl
+        │   │   │   │   │   ├── execution_policy.h
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── future.inl
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── get_value.h
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── internal
+        │   │   │   │   │   │   ├── copy_cross_system.h
+        │   │   │   │   │   │   └── copy_device_to_device.h
+        │   │   │   │   │   ├── iter_swap.h
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── make_unsigned_special.h
+        │   │   │   │   │   ├── malloc_and_free.h
+        │   │   │   │   │   ├── memory.inl
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── parallel_for.h
+        │   │   │   │   │   ├── par.h
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── par_to_seq.h
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── terminate.h
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   ├── unique.h
+        │   │   │   │   │   └── util.h
+        │   │   │   │   ├── error.h
+        │   │   │   │   ├── execution_policy.h
+        │   │   │   │   ├── future.h
+        │   │   │   │   ├── memory.h
+        │   │   │   │   ├── memory_resource.h
+        │   │   │   │   ├── pointer.h
+        │   │   │   │   └── vector.h
+        │   │   │   ├── detail
+        │   │   │   │   ├── adl
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── assign_value.h
+        │   │   │   │   │   ├── async
+        │   │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   │   └── transform.h
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── get_value.h
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── iter_swap.h
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── malloc_and_free.h
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   └── unique.h
+        │   │   │   │   ├── bad_alloc.h
+        │   │   │   │   ├── errno.h
+        │   │   │   │   ├── error_category.inl
+        │   │   │   │   ├── error_code.inl
+        │   │   │   │   ├── error_condition.inl
+        │   │   │   │   ├── generic
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── adjacent_difference.inl
+        │   │   │   │   │   ├── advance.h
+        │   │   │   │   │   ├── advance.inl
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── binary_search.inl
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── copy_if.inl
+        │   │   │   │   │   ├── copy.inl
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── count.inl
+        │   │   │   │   │   ├── distance.h
+        │   │   │   │   │   ├── distance.inl
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── equal.inl
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── extrema.inl
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── find.inl
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── gather.inl
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── generate.inl
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── inner_product.inl
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── memory.h
+        │   │   │   │   │   ├── memory.inl
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── merge.inl
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── mismatch.inl
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── partition.inl
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce_by_key.inl
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── reduce.inl
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── remove.inl
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── replace.inl
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── reverse.inl
+        │   │   │   │   │   ├── scalar
+        │   │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   │   └── binary_search.inl
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan_by_key.inl
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scan.inl
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── scatter.inl
+        │   │   │   │   │   ├── select_system_exists.h
+        │   │   │   │   │   ├── select_system.h
+        │   │   │   │   │   ├── select_system.inl
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── sequence.inl
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── set_operations.inl
+        │   │   │   │   │   ├── shuffle.h
+        │   │   │   │   │   ├── shuffle.inl
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── sort.inl
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── swap_ranges.inl
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── tabulate.inl
+        │   │   │   │   │   ├── tag.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── temporary_buffer.inl
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform.inl
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_reduce.inl
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── transform_scan.inl
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_copy.inl
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── uninitialized_fill.inl
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   ├── unique_by_key.inl
+        │   │   │   │   │   ├── unique.h
+        │   │   │   │   │   └── unique.inl
+        │   │   │   │   ├── internal
+        │   │   │   │   │   └── decompose.h
+        │   │   │   │   ├── sequential
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── assign_value.h
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── copy_backward.h
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── copy.inl
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── execution_policy.h
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── general_copy.h
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── get_value.h
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── insertion_sort.h
+        │   │   │   │   │   ├── iter_swap.h
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── malloc_and_free.h
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── merge.inl
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── sort.inl
+        │   │   │   │   │   ├── stable_merge_sort.h
+        │   │   │   │   │   ├── stable_merge_sort.inl
+        │   │   │   │   │   ├── stable_primitive_sort.h
+        │   │   │   │   │   ├── stable_primitive_sort.inl
+        │   │   │   │   │   ├── stable_radix_sort.h
+        │   │   │   │   │   ├── stable_radix_sort.inl
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── trivial_copy.h
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   └── unique.h
+        │   │   │   │   └── system_error.inl
+        │   │   │   ├── error_code.h
+        │   │   │   ├── omp
+        │   │   │   │   ├── detail
+        │   │   │   │   │   ├── adjacent_difference.h
+        │   │   │   │   │   ├── assign_value.h
+        │   │   │   │   │   ├── binary_search.h
+        │   │   │   │   │   ├── copy.h
+        │   │   │   │   │   ├── copy_if.h
+        │   │   │   │   │   ├── copy_if.inl
+        │   │   │   │   │   ├── copy.inl
+        │   │   │   │   │   ├── count.h
+        │   │   │   │   │   ├── default_decomposition.h
+        │   │   │   │   │   ├── default_decomposition.inl
+        │   │   │   │   │   ├── equal.h
+        │   │   │   │   │   ├── execution_policy.h
+        │   │   │   │   │   ├── extrema.h
+        │   │   │   │   │   ├── fill.h
+        │   │   │   │   │   ├── find.h
+        │   │   │   │   │   ├── for_each.h
+        │   │   │   │   │   ├── for_each.inl
+        │   │   │   │   │   ├── gather.h
+        │   │   │   │   │   ├── generate.h
+        │   │   │   │   │   ├── get_value.h
+        │   │   │   │   │   ├── inner_product.h
+        │   │   │   │   │   ├── iter_swap.h
+        │   │   │   │   │   ├── logical.h
+        │   │   │   │   │   ├── malloc_and_free.h
+        │   │   │   │   │   ├── memory.inl
+        │   │   │   │   │   ├── merge.h
+        │   │   │   │   │   ├── mismatch.h
+        │   │   │   │   │   ├── par.h
+        │   │   │   │   │   ├── partition.h
+        │   │   │   │   │   ├── partition.inl
+        │   │   │   │   │   ├── per_device_resource.h
+        │   │   │   │   │   ├── pragma_omp.h
+        │   │   │   │   │   ├── reduce_by_key.h
+        │   │   │   │   │   ├── reduce_by_key.inl
+        │   │   │   │   │   ├── reduce.h
+        │   │   │   │   │   ├── reduce.inl
+        │   │   │   │   │   ├── reduce_intervals.h
+        │   │   │   │   │   ├── reduce_intervals.inl
+        │   │   │   │   │   ├── remove.h
+        │   │   │   │   │   ├── remove.inl
+        │   │   │   │   │   ├── replace.h
+        │   │   │   │   │   ├── reverse.h
+        │   │   │   │   │   ├── scan_by_key.h
+        │   │   │   │   │   ├── scan.h
+        │   │   │   │   │   ├── scatter.h
+        │   │   │   │   │   ├── sequence.h
+        │   │   │   │   │   ├── set_operations.h
+        │   │   │   │   │   ├── sort.h
+        │   │   │   │   │   ├── sort.inl
+        │   │   │   │   │   ├── swap_ranges.h
+        │   │   │   │   │   ├── tabulate.h
+        │   │   │   │   │   ├── temporary_buffer.h
+        │   │   │   │   │   ├── transform.h
+        │   │   │   │   │   ├── transform_reduce.h
+        │   │   │   │   │   ├── transform_scan.h
+        │   │   │   │   │   ├── uninitialized_copy.h
+        │   │   │   │   │   ├── uninitialized_fill.h
+        │   │   │   │   │   ├── unique_by_key.h
+        │   │   │   │   │   ├── unique_by_key.inl
+        │   │   │   │   │   ├── unique.h
+        │   │   │   │   │   └── unique.inl
+        │   │   │   │   ├── execution_policy.h
+        │   │   │   │   ├── memory.h
+        │   │   │   │   ├── memory_resource.h
+        │   │   │   │   ├── pointer.h
+        │   │   │   │   └── vector.h
+        │   │   │   ├── system_error.h
+        │   │   │   └── tbb
+        │   │   │       ├── detail
+        │   │   │       │   ├── adjacent_difference.h
+        │   │   │       │   ├── assign_value.h
+        │   │   │       │   ├── binary_search.h
+        │   │   │       │   ├── copy.h
+        │   │   │       │   ├── copy_if.h
+        │   │   │       │   ├── copy_if.inl
+        │   │   │       │   ├── copy.inl
+        │   │   │       │   ├── count.h
+        │   │   │       │   ├── equal.h
+        │   │   │       │   ├── execution_policy.h
+        │   │   │       │   ├── extrema.h
+        │   │   │       │   ├── fill.h
+        │   │   │       │   ├── find.h
+        │   │   │       │   ├── for_each.h
+        │   │   │       │   ├── for_each.inl
+        │   │   │       │   ├── gather.h
+        │   │   │       │   ├── generate.h
+        │   │   │       │   ├── get_value.h
+        │   │   │       │   ├── inner_product.h
+        │   │   │       │   ├── iter_swap.h
+        │   │   │       │   ├── logical.h
+        │   │   │       │   ├── malloc_and_free.h
+        │   │   │       │   ├── memory.inl
+        │   │   │       │   ├── merge.h
+        │   │   │       │   ├── merge.inl
+        │   │   │       │   ├── mismatch.h
+        │   │   │       │   ├── par.h
+        │   │   │       │   ├── partition.h
+        │   │   │       │   ├── partition.inl
+        │   │   │       │   ├── per_device_resource.h
+        │   │   │       │   ├── reduce_by_key.h
+        │   │   │       │   ├── reduce_by_key.inl
+        │   │   │       │   ├── reduce.h
+        │   │   │       │   ├── reduce.inl
+        │   │   │       │   ├── reduce_intervals.h
+        │   │   │       │   ├── remove.h
+        │   │   │       │   ├── remove.inl
+        │   │   │       │   ├── replace.h
+        │   │   │       │   ├── reverse.h
+        │   │   │       │   ├── scan_by_key.h
+        │   │   │       │   ├── scan.h
+        │   │   │       │   ├── scan.inl
+        │   │   │       │   ├── scatter.h
+        │   │   │       │   ├── sequence.h
+        │   │   │       │   ├── set_operations.h
+        │   │   │       │   ├── sort.h
+        │   │   │       │   ├── sort.inl
+        │   │   │       │   ├── swap_ranges.h
+        │   │   │       │   ├── tabulate.h
+        │   │   │       │   ├── temporary_buffer.h
+        │   │   │       │   ├── transform.h
+        │   │   │       │   ├── transform_reduce.h
+        │   │   │       │   ├── transform_scan.h
+        │   │   │       │   ├── uninitialized_copy.h
+        │   │   │       │   ├── uninitialized_fill.h
+        │   │   │       │   ├── unique_by_key.h
+        │   │   │       │   ├── unique_by_key.inl
+        │   │   │       │   ├── unique.h
+        │   │   │       │   └── unique.inl
+        │   │   │       ├── execution_policy.h
+        │   │   │       ├── memory.h
+        │   │   │       ├── memory_resource.h
+        │   │   │       ├── pointer.h
+        │   │   │       └── vector.h
+        │   │   ├── system_error.h
+        │   │   ├── tabulate.h
+        │   │   ├── transform.h
+        │   │   ├── transform_reduce.h
+        │   │   ├── transform_scan.h
+        │   │   ├── tuple.h
+        │   │   ├── type_traits
+        │   │   │   ├── integer_sequence.h
+        │   │   │   ├── is_contiguous_iterator.h
+        │   │   │   ├── is_execution_policy.h
+        │   │   │   ├── is_operator_less_or_greater_function_object.h
+        │   │   │   ├── is_operator_plus_function_object.h
+        │   │   │   ├── is_trivially_relocatable.h
+        │   │   │   ├── logical_metafunctions.h
+        │   │   │   ├── remove_cvref.h
+        │   │   │   └── void_t.h
+        │   │   ├── uninitialized_copy.h
+        │   │   ├── uninitialized_fill.h
+        │   │   ├── unique.h
+        │   │   ├── universal_allocator.h
+        │   │   ├── universal_ptr.h
+        │   │   ├── universal_vector.h
+        │   │   ├── version.h
+        │   │   └── zip_function.h
+        │   ├── vector_functions.h
+        │   ├── vector_functions.hpp
+        │   └── vector_types.h
+        └── lib
+            ├── cmake
+            │   ├── cccl
+            │   │   ├── cccl-config.cmake
+            │   │   └── cccl-config-version.cmake
+            │   ├── cub
+            │   │   ├── cub-config.cmake
+            │   │   ├── cub-config-version.cmake
+            │   │   └── cub-header-search.cmake
+            │   ├── libcudacxx
+            │   │   ├── libcudacxx-config.cmake
+            │   │   ├── libcudacxx-config-version.cmake
+            │   │   └── libcudacxx-header-search.cmake
+            │   └── thrust
+            │       ├── FindTBB.cmake
+            │       ├── README.md
+            │       ├── thrust-config.cmake
+            │       ├── thrust-config-version.cmake
+            │       └── thrust-header-search.cmake
+            ├── libaccinj64.so -> libaccinj64.so.12.5
+            ├── libaccinj64.so.12.5 -> libaccinj64.so.12.5.82
+            ├── libaccinj64.so.12.5.82
+            ├── libcheckpoint.so
+            ├── libcublasLt.so -> libcublasLt.so.12
+            ├── libcublasLt.so.12 -> libcublasLt.so.12.5.3.2
+            ├── libcublasLt.so.12.5.3.2
+            ├── libcublasLt_static.a
+            ├── libcublas.so -> libcublas.so.12
+            ├── libcublas.so.12 -> libcublas.so.12.5.3.2
+            ├── libcublas.so.12.5.3.2
+            ├── libcublas_static.a
+            ├── libcudadevrt.a
+            ├── libcudart.so -> libcudart.so.12
+            ├── libcudart.so.12 -> libcudart.so.12.5.82
+            ├── libcudart.so.12.5.82
+            ├── libcudart_static.a
+            ├── libcufft.so -> libcufft.so.11
+            ├── libcufft.so.11 -> libcufft.so.11.2.3.61
+            ├── libcufft.so.11.2.3.61
+            ├── libcufft_static.a
+            ├── libcufft_static_nocallback.a
+            ├── libcufftw.so -> libcufftw.so.11
+            ├── libcufftw.so.11 -> libcufftw.so.11.2.3.61
+            ├── libcufftw.so.11.2.3.61
+            ├── libcufftw_static.a
+            ├── libcufile_rdma.so -> libcufile_rdma.so.1
+            ├── libcufile_rdma.so.1 -> libcufile_rdma.so.1.10.1
+            ├── libcufile_rdma.so.1.10.1
+            ├── libcufile_rdma_static.a
+            ├── libcufile.so -> libcufile.so.0
+            ├── libcufile.so.0 -> libcufile.so.1.10.1
+            ├── libcufile.so.1.10.1
+            ├── libcufile_static.a
+            ├── libcufilt.a
+            ├── libcuinj64.so -> libcuinj64.so.12.5
+            ├── libcuinj64.so.12.5 -> libcuinj64.so.12.5.82
+            ├── libcuinj64.so.12.5.82
+            ├── libculibos.a
+            ├── libcupti.so -> libcupti.so.12
+            ├── libcupti.so.12 -> libcupti.so.2024.2.1
+            ├── libcupti.so.2024.2.1
+            ├── libcupti_static.a
+            ├── libcurand.so -> libcurand.so.10
+            ├── libcurand.so.10 -> libcurand.so.10.3.6.82
+            ├── libcurand.so.10.3.6.82
+            ├── libcurand_static.a
+            ├── libcusolver_lapack_static.a
+            ├── libcusolver_metis_static.a
+            ├── libcusolverMg.so -> libcusolverMg.so.11
+            ├── libcusolverMg.so.11 -> libcusolverMg.so.11.6.3.83
+            ├── libcusolverMg.so.11.6.3.83
+            ├── libcusolver.so -> libcusolver.so.11
+            ├── libcusolver.so.11 -> libcusolver.so.11.6.3.83
+            ├── libcusolver.so.11.6.3.83
+            ├── libcusolver_static.a
+            ├── libcusparse.so -> libcusparse.so.12
+            ├── libcusparse.so.12 -> libcusparse.so.12.5.1.3
+            ├── libcusparse.so.12.5.1.3
+            ├── libcusparse_static.a
+            ├── libmetis_static.a
+            ├── libnppc.so -> libnppc.so.12
+            ├── libnppc.so.12 -> libnppc.so.12.3.0.159
+            ├── libnppc.so.12.3.0.159
+            ├── libnppc_static.a
+            ├── libnppial.so -> libnppial.so.12
+            ├── libnppial.so.12 -> libnppial.so.12.3.0.159
+            ├── libnppial.so.12.3.0.159
+            ├── libnppial_static.a
+            ├── libnppicc.so -> libnppicc.so.12
+            ├── libnppicc.so.12 -> libnppicc.so.12.3.0.159
+            ├── libnppicc.so.12.3.0.159
+            ├── libnppicc_static.a
+            ├── libnppidei.so -> libnppidei.so.12
+            ├── libnppidei.so.12 -> libnppidei.so.12.3.0.159
+            ├── libnppidei.so.12.3.0.159
+            ├── libnppidei_static.a
+            ├── libnppif.so -> libnppif.so.12
+            ├── libnppif.so.12 -> libnppif.so.12.3.0.159
+            ├── libnppif.so.12.3.0.159
+            ├── libnppif_static.a
+            ├── libnppig.so -> libnppig.so.12
+            ├── libnppig.so.12 -> libnppig.so.12.3.0.159
+            ├── libnppig.so.12.3.0.159
+            ├── libnppig_static.a
+            ├── libnppim.so -> libnppim.so.12
+            ├── libnppim.so.12 -> libnppim.so.12.3.0.159
+            ├── libnppim.so.12.3.0.159
+            ├── libnppim_static.a
+            ├── libnppist.so -> libnppist.so.12
+            ├── libnppist.so.12 -> libnppist.so.12.3.0.159
+            ├── libnppist.so.12.3.0.159
+            ├── libnppist_static.a
+            ├── libnppisu.so -> libnppisu.so.12
+            ├── libnppisu.so.12 -> libnppisu.so.12.3.0.159
+            ├── libnppisu.so.12.3.0.159
+            ├── libnppisu_static.a
+            ├── libnppitc.so -> libnppitc.so.12
+            ├── libnppitc.so.12 -> libnppitc.so.12.3.0.159
+            ├── libnppitc.so.12.3.0.159
+            ├── libnppitc_static.a
+            ├── libnpps.so -> libnpps.so.12
+            ├── libnpps.so.12 -> libnpps.so.12.3.0.159
+            ├── libnpps.so.12.3.0.159
+            ├── libnpps_static.a
+            ├── libnvblas.so -> libnvblas.so.12
+            ├── libnvblas.so.12 -> libnvblas.so.12.5.3.2
+            ├── libnvblas.so.12.5.3.2
+            ├── libnvfatbin.so -> libnvfatbin.so.12
+            ├── libnvfatbin.so.12 -> libnvfatbin.so.12.5.82
+            ├── libnvfatbin.so.12.5.82
+            ├── libnvfatbin_static.a
+            ├── libnvJitLink.so -> libnvJitLink.so.12
+            ├── libnvJitLink.so.12 -> libnvJitLink.so.12.5.82
+            ├── libnvJitLink.so.12.5.82
+            ├── libnvJitLink_static.a
+            ├── libnvjpeg.so -> libnvjpeg.so.12
+            ├── libnvjpeg.so.12 -> libnvjpeg.so.12.3.2.81
+            ├── libnvjpeg.so.12.3.2.81
+            ├── libnvjpeg_static.a
+            ├── libnvperf_host.so
+            ├── libnvperf_host_static.a
+            ├── libnvperf_target.so
+            ├── libnvptxcompiler_static.a
+            ├── libnvrtc-builtins.so -> libnvrtc-builtins.so.12.5
+            ├── libnvrtc-builtins.so.12.5 -> libnvrtc-builtins.so.12.5.82
+            ├── libnvrtc-builtins.so.12.5.82
+            ├── libnvrtc-builtins_static.a
+            ├── libnvrtc.so -> libnvrtc.so.12
+            ├── libnvrtc.so.12 -> libnvrtc.so.12.5.82
+            ├── libnvrtc.so.12.5.82
+            ├── libnvrtc_static.a
+            ├── libnvToolsExt.so -> libnvToolsExt.so.1
+            ├── libnvToolsExt.so.1 -> libnvToolsExt.so.1.0.0
+            ├── libnvToolsExt.so.1.0.0
+            ├── libOpenCL.so -> libOpenCL.so.1
+            ├── libOpenCL.so.1 -> libOpenCL.so.1.0
+            ├── libOpenCL.so.1.0 -> libOpenCL.so.1.0.0
+            ├── libOpenCL.so.1.0.0
+            ├── libpcsamplingutil.so
+            └── stubs
+                ├── libcublasLt.so
+                ├── libcublas.so
+                ├── libcuda.so
+                ├── libcufft.so
+                ├── libcufftw.so
+                ├── libcurand.so
+                ├── libcusolverMg.so
+                ├── libcusolver.so
+                ├── libcusparse.so
+                ├── libnppc.so
+                ├── libnppial.so
+                ├── libnppicc.so
+                ├── libnppidei.so
+                ├── libnppif.so
+                ├── libnppig.so
+                ├── libnppim.so
+                ├── libnppist.so
+                ├── libnppisu.so
+                ├── libnppitc.so
+                ├── libnpps.so
+                ├── libnvfatbin.so
+                ├── libnvidia-ml.a
+                ├── libnvidia-ml.so
+                ├── libnvJitLink.so
+                ├── libnvjpeg.so
+                └── libnvrtc.so
+
+213 directories, 2696 files

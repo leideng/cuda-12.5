@@ -1,0 +1,140 @@
+/usr/local/cuda-12.5/
+├── bin
+│   ├── bin2c
+│   ├── compute-sanitizer
+│   ├── crt
+│   │   ├── link.stub
+│   │   └── prelink.stub
+│   ├── cudafe++
+│   ├── cuda-gdb
+│   ├── cuda-gdb-minimal
+│   ├── cuda-gdb-python3.10-tui
+│   ├── cuda-gdb-python3.11-tui
+│   ├── cuda-gdb-python3.12-tui
+│   ├── cuda-gdb-python3.8-tui
+│   ├── cuda-gdb-python3.9-tui
+│   ├── cuda-gdbserver
+│   ├── cu++filt
+│   ├── cuobjdump
+│   ├── fatbinary
+│   ├── ncu
+│   ├── ncu-ui
+│   ├── nvcc
+│   ├── __nvcc_device_query
+│   ├── nvcc.profile
+│   ├── nvdisasm
+│   ├── nvlink
+│   ├── nvprof
+│   ├── nvprune
+│   └── ptxas
+├── compat
+│   ├── libcudadebugger.so.1 -> libcudadebugger.so.555.42.06
+│   ├── libcudadebugger.so.555.42.06
+│   ├── libcuda.so -> libcuda.so.1
+│   ├── libcuda.so.1 -> libcuda.so.555.42.06
+│   ├── libcuda.so.555.42.06
+│   ├── libnvidia-nvvm.so -> libnvidia-nvvm.so.4
+│   ├── libnvidia-nvvm.so.4 -> libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-pkcs11-openssl3.so.555.42.06
+│   ├── libnvidia-pkcs11.so.555.42.06
+│   ├── libnvidia-ptxjitcompiler.so.1 -> libnvidia-ptxjitcompiler.so.555.42.06
+│   └── libnvidia-ptxjitcompiler.so.555.42.06
+├── compute-sanitizer
+│   ├── compute-sanitizer
+│   ├── docs
+│   │   ├── common
+│   │   ├── ComputeSanitizer
+│   │   ├── CopyrightAndLicenses
+│   │   ├── index.html
+│   │   ├── pdf
+│   │   ├── ReleaseNotes
+│   │   ├── SanitizerApi
+│   │   ├── SanitizerApiGuide
+│   │   ├── SanitizerNvtxGuide
+│   │   └── search
+│   ├── include
+│   │   ├── generated_cuda_gl_interop_meta.h
+│   │   ├── generated_cudaGL_meta.h
+│   │   ├── generated_cuda_meta.h
+│   │   ├── generated_cuda_profiler_api_meta.h
+│   │   ├── generated_cuda_runtime_api_meta.h
+│   │   ├── generated_cuda_vdpau_interop_meta.h
+│   │   ├── generated_cudaVDPAU_meta.h
+│   │   ├── sanitizer_barrier.h
+│   │   ├── sanitizer_callbacks.h
+│   │   ├── sanitizer_driver_cbid.h
+│   │   ├── sanitizer.h
+│   │   ├── sanitizer_memory.h
+│   │   ├── sanitizer_patching.h
+│   │   ├── sanitizer_result.h
+│   │   ├── sanitizer_runtime_cbid.h
+│   │   └── sanitizer_stream.h
+│   ├── libInterceptorInjectionTarget.so
+│   ├── libsanitizer-collection.so
+│   ├── libsanitizer-public.so
+│   ├── libTreeLauncherPlaceholder.so
+│   ├── libTreeLauncherTargetInjection.so
+│   ├── libTreeLauncherTargetUpdatePreloadInjection.so
+│   ├── TreeLauncherSubreaper
+│   ├── TreeLauncherTargetLdPreloadHelper
+│   └── x86
+│       ├── libInterceptorInjectionTarget.so
+│       ├── libTreeLauncherPlaceholder.so
+│       ├── libTreeLauncherTargetInjection.so
+│       ├── libTreeLauncherTargetUpdatePreloadInjection.so
+│       ├── TreeLauncherSubreaper
+│       └── TreeLauncherTargetLdPreloadHelper
+├── doc
+│   └── man
+│       └── man3
+├── extras
+│   ├── CUPTI
+│   │   ├── doc
+│   │   └── samples
+│   └── Debugger
+│       ├── include
+│       ├── lib64
+│       └── Readme.txt
+├── gds
+│   ├── cufile.json
+│   └── README
+├── include -> targets/x86_64-linux/include
+├── lib64 -> targets/x86_64-linux/lib
+├── nvml
+│   └── example
+│       ├── example.c
+│       ├── Makefile
+│       ├── README.txt
+│       └── supportedVgpus.c
+├── nvvm
+│   ├── bin
+│   │   └── cicc
+│   ├── include
+│   │   └── nvvm.h
+│   ├── lib64
+│   │   ├── libnvvm.so -> libnvvm.so.4
+│   │   ├── libnvvm.so.4 -> libnvvm.so.4.0.0
+│   │   └── libnvvm.so.4.0.0
+│   └── libdevice
+│       └── libdevice.10.bc
+├── share
+│   └── gdb
+│       ├── python
+│       ├── syscalls
+│       └── system-gdbinit
+├── src
+│   ├── cusparse_fortran.c
+│   ├── cusparse_fortran_common.h
+│   ├── cusparse_fortran.h
+│   ├── fortran.c
+│   ├── fortran_common.h
+│   ├── fortran.h
+│   ├── fortran_thunking.c
+│   └── fortran_thunking.h
+└── targets
+    └── x86_64-linux
+        ├── include
+        └── lib
+
+46 directories, 91 files

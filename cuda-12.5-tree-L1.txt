@@ -1,0 +1,16 @@
+/usr/local/cuda-12.5/
+├── bin
+├── compat
+├── compute-sanitizer
+├── doc
+├── extras
+├── gds
+├── include -> targets/x86_64-linux/include
+├── lib64 -> targets/x86_64-linux/lib
+├── nvml
+├── nvvm
+├── share
+├── src
+└── targets
+
+13 directories, 0 files

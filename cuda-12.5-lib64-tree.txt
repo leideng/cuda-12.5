@@ -1,0 +1,188 @@
+/usr/local/cuda-12.5/lib64
+├── cmake
+│   ├── cccl
+│   │   ├── cccl-config.cmake
+│   │   └── cccl-config-version.cmake
+│   ├── cub
+│   │   ├── cub-config.cmake
+│   │   ├── cub-config-version.cmake
+│   │   └── cub-header-search.cmake
+│   ├── libcudacxx
+│   │   ├── libcudacxx-config.cmake
+│   │   ├── libcudacxx-config-version.cmake
+│   │   └── libcudacxx-header-search.cmake
+│   └── thrust
+│       ├── FindTBB.cmake
+│       ├── README.md
+│       ├── thrust-config.cmake
+│       ├── thrust-config-version.cmake
+│       └── thrust-header-search.cmake
+├── libaccinj64.so -> libaccinj64.so.12.5
+├── libaccinj64.so.12.5 -> libaccinj64.so.12.5.82
+├── libaccinj64.so.12.5.82
+├── libcheckpoint.so
+├── libcublasLt.so -> libcublasLt.so.12
+├── libcublasLt.so.12 -> libcublasLt.so.12.5.3.2
+├── libcublasLt.so.12.5.3.2
+├── libcublasLt_static.a
+├── libcublas.so -> libcublas.so.12
+├── libcublas.so.12 -> libcublas.so.12.5.3.2
+├── libcublas.so.12.5.3.2
+├── libcublas_static.a
+├── libcudadevrt.a
+├── libcudart.so -> libcudart.so.12
+├── libcudart.so.12 -> libcudart.so.12.5.82
+├── libcudart.so.12.5.82
+├── libcudart_static.a
+├── libcufft.so -> libcufft.so.11
+├── libcufft.so.11 -> libcufft.so.11.2.3.61
+├── libcufft.so.11.2.3.61
+├── libcufft_static.a
+├── libcufft_static_nocallback.a
+├── libcufftw.so -> libcufftw.so.11
+├── libcufftw.so.11 -> libcufftw.so.11.2.3.61
+├── libcufftw.so.11.2.3.61
+├── libcufftw_static.a
+├── libcufile_rdma.so -> libcufile_rdma.so.1
+├── libcufile_rdma.so.1 -> libcufile_rdma.so.1.10.1
+├── libcufile_rdma.so.1.10.1
+├── libcufile_rdma_static.a
+├── libcufile.so -> libcufile.so.0
+├── libcufile.so.0 -> libcufile.so.1.10.1
+├── libcufile.so.1.10.1
+├── libcufile_static.a
+├── libcufilt.a
+├── libcuinj64.so -> libcuinj64.so.12.5
+├── libcuinj64.so.12.5 -> libcuinj64.so.12.5.82
+├── libcuinj64.so.12.5.82
+├── libculibos.a
+├── libcupti.so -> libcupti.so.12
+├── libcupti.so.12 -> libcupti.so.2024.2.1
+├── libcupti.so.2024.2.1
+├── libcupti_static.a
+├── libcurand.so -> libcurand.so.10
+├── libcurand.so.10 -> libcurand.so.10.3.6.82
+├── libcurand.so.10.3.6.82
+├── libcurand_static.a
+├── libcusolver_lapack_static.a
+├── libcusolver_metis_static.a
+├── libcusolverMg.so -> libcusolverMg.so.11
+├── libcusolverMg.so.11 -> libcusolverMg.so.11.6.3.83
+├── libcusolverMg.so.11.6.3.83
+├── libcusolver.so -> libcusolver.so.11
+├── libcusolver.so.11 -> libcusolver.so.11.6.3.83
+├── libcusolver.so.11.6.3.83
+├── libcusolver_static.a
+├── libcusparse.so -> libcusparse.so.12
+├── libcusparse.so.12 -> libcusparse.so.12.5.1.3
+├── libcusparse.so.12.5.1.3
+├── libcusparse_static.a
+├── libmetis_static.a
+├── libnppc.so -> libnppc.so.12
+├── libnppc.so.12 -> libnppc.so.12.3.0.159
+├── libnppc.so.12.3.0.159
+├── libnppc_static.a
+├── libnppial.so -> libnppial.so.12
+├── libnppial.so.12 -> libnppial.so.12.3.0.159
+├── libnppial.so.12.3.0.159
+├── libnppial_static.a
+├── libnppicc.so -> libnppicc.so.12
+├── libnppicc.so.12 -> libnppicc.so.12.3.0.159
+├── libnppicc.so.12.3.0.159
+├── libnppicc_static.a
+├── libnppidei.so -> libnppidei.so.12
+├── libnppidei.so.12 -> libnppidei.so.12.3.0.159
+├── libnppidei.so.12.3.0.159
+├── libnppidei_static.a
+├── libnppif.so -> libnppif.so.12
+├── libnppif.so.12 -> libnppif.so.12.3.0.159
+├── libnppif.so.12.3.0.159
+├── libnppif_static.a
+├── libnppig.so -> libnppig.so.12
+├── libnppig.so.12 -> libnppig.so.12.3.0.159
+├── libnppig.so.12.3.0.159
+├── libnppig_static.a
+├── libnppim.so -> libnppim.so.12
+├── libnppim.so.12 -> libnppim.so.12.3.0.159
+├── libnppim.so.12.3.0.159
+├── libnppim_static.a
+├── libnppist.so -> libnppist.so.12
+├── libnppist.so.12 -> libnppist.so.12.3.0.159
+├── libnppist.so.12.3.0.159
+├── libnppist_static.a
+├── libnppisu.so -> libnppisu.so.12
+├── libnppisu.so.12 -> libnppisu.so.12.3.0.159
+├── libnppisu.so.12.3.0.159
+├── libnppisu_static.a
+├── libnppitc.so -> libnppitc.so.12
+├── libnppitc.so.12 -> libnppitc.so.12.3.0.159
+├── libnppitc.so.12.3.0.159
+├── libnppitc_static.a
+├── libnpps.so -> libnpps.so.12
+├── libnpps.so.12 -> libnpps.so.12.3.0.159
+├── libnpps.so.12.3.0.159
+├── libnpps_static.a
+├── libnvblas.so -> libnvblas.so.12
+├── libnvblas.so.12 -> libnvblas.so.12.5.3.2
+├── libnvblas.so.12.5.3.2
+├── libnvfatbin.so -> libnvfatbin.so.12
+├── libnvfatbin.so.12 -> libnvfatbin.so.12.5.82
+├── libnvfatbin.so.12.5.82
+├── libnvfatbin_static.a
+├── libnvJitLink.so -> libnvJitLink.so.12
+├── libnvJitLink.so.12 -> libnvJitLink.so.12.5.82
+├── libnvJitLink.so.12.5.82
+├── libnvJitLink_static.a
+├── libnvjpeg.so -> libnvjpeg.so.12
+├── libnvjpeg.so.12 -> libnvjpeg.so.12.3.2.81
+├── libnvjpeg.so.12.3.2.81
+├── libnvjpeg_static.a
+├── libnvperf_host.so
+├── libnvperf_host_static.a
+├── libnvperf_target.so
+├── libnvptxcompiler_static.a
+├── libnvrtc-builtins.so -> libnvrtc-builtins.so.12.5
+├── libnvrtc-builtins.so.12.5 -> libnvrtc-builtins.so.12.5.82
+├── libnvrtc-builtins.so.12.5.82
+├── libnvrtc-builtins_static.a
+├── libnvrtc.so -> libnvrtc.so.12
+├── libnvrtc.so.12 -> libnvrtc.so.12.5.82
+├── libnvrtc.so.12.5.82
+├── libnvrtc_static.a
+├── libnvToolsExt.so -> libnvToolsExt.so.1
+├── libnvToolsExt.so.1 -> libnvToolsExt.so.1.0.0
+├── libnvToolsExt.so.1.0.0
+├── libOpenCL.so -> libOpenCL.so.1
+├── libOpenCL.so.1 -> libOpenCL.so.1.0
+├── libOpenCL.so.1.0 -> libOpenCL.so.1.0.0
+├── libOpenCL.so.1.0.0
+├── libpcsamplingutil.so
+└── stubs
+    ├── libcublasLt.so
+    ├── libcublas.so
+    ├── libcuda.so
+    ├── libcufft.so
+    ├── libcufftw.so
+    ├── libcurand.so
+    ├── libcusolverMg.so
+    ├── libcusolver.so
+    ├── libcusparse.so
+    ├── libnppc.so
+    ├── libnppial.so
+    ├── libnppicc.so
+    ├── libnppidei.so
+    ├── libnppif.so
+    ├── libnppig.so
+    ├── libnppim.so
+    ├── libnppist.so
+    ├── libnppisu.so
+    ├── libnppitc.so
+    ├── libnpps.so
+    ├── libnvfatbin.so
+    ├── libnvidia-ml.a
+    ├── libnvidia-ml.so
+    ├── libnvJitLink.so
+    ├── libnvjpeg.so
+    └── libnvrtc.so
+
+6 directories, 179 files

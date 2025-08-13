@@ -1,0 +1,85 @@
+/usr/local/cuda-12.5/
+├── bin
+│   ├── bin2c
+│   ├── compute-sanitizer
+│   ├── crt
+│   ├── cudafe++
+│   ├── cuda-gdb
+│   ├── cuda-gdb-minimal
+│   ├── cuda-gdb-python3.10-tui
+│   ├── cuda-gdb-python3.11-tui
+│   ├── cuda-gdb-python3.12-tui
+│   ├── cuda-gdb-python3.8-tui
+│   ├── cuda-gdb-python3.9-tui
+│   ├── cuda-gdbserver
+│   ├── cu++filt
+│   ├── cuobjdump
+│   ├── fatbinary
+│   ├── ncu
+│   ├── ncu-ui
+│   ├── nvcc
+│   ├── __nvcc_device_query
+│   ├── nvcc.profile
+│   ├── nvdisasm
+│   ├── nvlink
+│   ├── nvprof
+│   ├── nvprune
+│   └── ptxas
+├── compat
+│   ├── libcudadebugger.so.1 -> libcudadebugger.so.555.42.06
+│   ├── libcudadebugger.so.555.42.06
+│   ├── libcuda.so -> libcuda.so.1
+│   ├── libcuda.so.1 -> libcuda.so.555.42.06
+│   ├── libcuda.so.555.42.06
+│   ├── libnvidia-nvvm.so -> libnvidia-nvvm.so.4
+│   ├── libnvidia-nvvm.so.4 -> libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-nvvm.so.555.42.06
+│   ├── libnvidia-pkcs11-openssl3.so.555.42.06
+│   ├── libnvidia-pkcs11.so.555.42.06
+│   ├── libnvidia-ptxjitcompiler.so.1 -> libnvidia-ptxjitcompiler.so.555.42.06
+│   └── libnvidia-ptxjitcompiler.so.555.42.06
+├── compute-sanitizer
+│   ├── compute-sanitizer
+│   ├── docs
+│   ├── include
+│   ├── libInterceptorInjectionTarget.so
+│   ├── libsanitizer-collection.so
+│   ├── libsanitizer-public.so
+│   ├── libTreeLauncherPlaceholder.so
+│   ├── libTreeLauncherTargetInjection.so
+│   ├── libTreeLauncherTargetUpdatePreloadInjection.so
+│   ├── TreeLauncherSubreaper
+│   ├── TreeLauncherTargetLdPreloadHelper
+│   └── x86
+├── doc
+│   └── man
+├── extras
+│   ├── CUPTI
+│   └── Debugger
+├── gds
+│   ├── cufile.json
+│   └── README
+├── include -> targets/x86_64-linux/include
+├── lib64 -> targets/x86_64-linux/lib
+├── nvml
+│   └── example
+├── nvvm
+│   ├── bin
+│   ├── include
+│   ├── lib64
+│   └── libdevice
+├── share
+│   └── gdb
+├── src
+│   ├── cusparse_fortran.c
+│   ├── cusparse_fortran_common.h
+│   ├── cusparse_fortran.h
+│   ├── fortran.c
+│   ├── fortran_common.h
+│   ├── fortran.h
+│   ├── fortran_thunking.c
+│   └── fortran_thunking.h
+└── targets
+    └── x86_64-linux
+
+27 directories, 55 files
